@@ -30,17 +30,17 @@ export const fora: CaseStudy = {
   },
   short: {
     product:
-      "Fora is where Kudy's clients manage their investments, on web and mobile. It sits in the same space as Wealthsimple or Cowrywise: you browse funds like Eurobonds and hedge funds, put money in, take it out, and see how your portfolio is doing.",
+      "Fora is Kudy’s digital investment platform, available across web and mobile. It gives clients a central place to manage their investments, from investing in Eurobonds and mutual funds to managing portfolios across different regions. Clients can also quickly discover investment opportunities, review transaction history, and track portfolio performance.",
     problem:
       "Kudy started as a private investment club, and for years an account manager handled everything for every client. As the company grew into a global fund manager, that stopped scaling. Clients waited on replies, and the team spent their days on requests clients could have done themselves.",
     outcome:
-      "Since launch, more than 2,000 clients have signed up and use Fora, and millions in dollar and naira subscriptions have gone through it. Client satisfaction and engagement rose 25%, and company revenue grew 7%.",
+      "Since launch, more than 2,000 clients have signed up and use Fora, with over $4 million and ₦1.8 billion in transactions processed through the platform’s payment infrastructure. The platform also contributed to a 30% increase in user satisfaction and improved the speed and efficiency of operations.",
   },
   stats: [
     { value: "2,000+", label: "clients signed up and actively using Fora" },
-    { value: "Millions", label: "in dollar and naira fund subscriptions processed" },
-    { value: "+25%", label: "in client satisfaction and engagement" },
-    { value: "+7%", label: "in company revenue" },
+    { value: "$4M+", label: "in dollar transactions processed" },
+    { value: "₦1.8B+", label: "in naira transactions processed" },
+    { value: "+30%", label: "in user satisfaction" },
   ],
   showcase: [
     {
@@ -51,7 +51,7 @@ export const fora: CaseStudy = {
     {
       type: "grid",
       items: [
-        { media: slot("Funds list", 4 / 3), caption: "All of Kudy's funds in one list, from Eurobonds to hedge funds." },
+        { media: slot("Funds list", 4 / 3), caption: "All of Kudy's funds in one list, from Eurobonds to mutual funds." },
         { media: slot("Fund detail page", 4 / 3), caption: "The fund page answers the questions clients used to email about." },
       ],
     },
@@ -132,7 +132,7 @@ export const fora: CaseStudy = {
           {
             type: "text",
             paragraphs: [
-              "Kudy is an alternative investment manager, licensed in Luxembourg and, since 2023, by Nigeria's SEC. It gives clients access to funds like Eurobonds and hedge funds, in dollars and naira.",
+              "Kudy is an alternative investment manager, licensed in Luxembourg and, since 2023, by Nigeria's SEC. It gives clients access to investments like Eurobonds and mutual funds, in dollars and naira.",
               "It didn't start that way. Kudy began as a private investment club, and an account manager looked after every member. If you wanted to put money into a fund, take some out or understand how a fund worked, you messaged them and waited.",
               "That was fine with a small group of people who knew each other. As Kudy grew, it became the bottleneck. More clients meant more messages, longer waits and an operations team spending most of its time on requests that didn't really need a person.",
               "Fora was our answer. I've been the lead designer on it since 2021, working with a product manager and six engineers. It launched in late 2024. I designed the product end to end, including its visual identity and the design system it's built on.",
@@ -196,7 +196,7 @@ export const fora: CaseStudy = {
             type: "text",
             paragraphs: [
               "Most of what clients do in Fora comes down to three things: find a fund, put money in or take it out, and check how they're doing. I built the dashboard around those and kept everything else out of the way.",
-              "Each fund has its own page with what it invests in, its rate and its minimum. The goal was that a client could compare a Eurobond fund with a hedge fund without needing someone to explain the difference. Subscribing and selling happen from that page, in dollars or naira.",
+              "Each fund has its own page with what it invests in, its rate and its minimum. The goal was that a client could compare a Eurobond fund with a mutual fund without needing someone to explain the difference. Subscribing and selling happen from that page, in dollars or naira.",
             ],
           },
           {
@@ -262,9 +262,9 @@ export const fora: CaseStudy = {
             type: "stats",
             items: [
               { value: "2,000+", label: "clients signed up and actively using Fora" },
-              { value: "Millions", label: "in dollar and naira fund subscriptions processed" },
-              { value: "+25%", label: "in client satisfaction and engagement" },
-              { value: "+7%", label: "in company revenue" },
+              { value: "$4M+", label: "in dollar transactions processed" },
+              { value: "₦1.8B+", label: "in naira transactions processed" },
+              { value: "+30%", label: "in user satisfaction" },
             ],
           },
           {
