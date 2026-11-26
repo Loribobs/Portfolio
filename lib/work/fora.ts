@@ -61,8 +61,8 @@ export const fora: CaseStudy = {
     {
       type: "grid",
       items: [
-        { media: shot("funds-list", "Funds list"), caption: "Every available fund in one place, with its status, rate and minimums." },
-        { media: shot("fund-detail", "Fund detail page"), caption: "The fund page answers the questions clients used to email about." },
+        { media: shot("funds-list", "Funds list"), caption: "Users can now see a list of available funds" },
+        { media: shot("fund-detail", "Fund detail page"), caption: "A detailed page of what the fund is about" },
       ],
     },
     {
