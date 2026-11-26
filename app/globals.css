@@ -571,7 +571,6 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .wk-title-sm { font-size: 90px; line-height: 96px; max-width: 1200px; }
 .wk-summary {
   margin-top: 40px;
-  max-width: 920px;
   font: 500 32px/40px var(--body);
   color: var(--cream);
 }
