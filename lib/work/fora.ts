@@ -14,7 +14,7 @@ export const fora: CaseStudy = {
   tags: ["Fintech", "Wealth management", "Web & mobile", "2022 – 2024"],
   title: "Fora",
   summary:
-    "Kudy's investment platform. I designed it so clients could pick a fund, invest in dollars or naira and keep an eye on their money without having to call their account manager every time.",
+    "I led the vision for reimagining Kudy’s digital investment experience, designing a new platform that made it easier for high-net-worth clients to discover investment opportunities, invest, and manage their portfolios. Kudy is a global alternative investment manager providing financial services and investment solutions to high-net-worth individuals.",
   facts: [
     { label: "Role", value: "Product Designer, design lead" },
     { label: "Team", value: "1 designer, 1 PM, 6 engineers" },
