@@ -19,6 +19,17 @@ const shot = (name: string, label: string, ratio = 4 / 5): Media => ({
   inset: 6,
 });
 
+/** Screen recording in public/work/fora/, shown whole on its own light background */
+const rec = (name: string, label: string, videoRatio: number): Media => ({
+  src: `/work/fora/${name}.mp4`,
+  poster: `/work/fora/posters/${name}.jpg`,
+  label,
+  ratio: 4 / 5,
+  videoRatio,
+  bg: "#F8F8FA",
+  fit: "contain",
+});
+
 export const fora: CaseStudy = {
   slug: "fora",
   tags: ["Fintech", "Wealth management", "Web & mobile", "2021 – 2026"],
@@ -73,8 +84,8 @@ export const fora: CaseStudy = {
     {
       type: "grid",
       items: [
-        { media: slot("Subscribe flow", 4 / 3), caption: "Subscribing to a fund." },
-        { media: slot("Redeem / sell flow", 4 / 3), caption: "Selling, which follows the same steps." },
+        { media: rec("buy-fund", "Subscribing to a fund", 826 / 1080), caption: "Subscribing to a Fund with all available payment options" },
+        { media: rec("sell-fund", "Selling a fund", 970 / 1326), caption: "Users can easily sell a Fund without sending an email." },
       ],
     },
     {
@@ -219,8 +230,8 @@ export const fora: CaseStudy = {
           {
             type: "grid",
             items: [
-              { media: slot("Subscribe flow", 4 / 3), caption: "Investing" },
-              { media: slot("Redeem / sell flow", 4 / 3), caption: "Withdrawing" },
+              { media: rec("buy-fund", "Subscribing to a fund", 826 / 1080), caption: "Investing" },
+              { media: rec("sell-fund", "Selling a fund", 970 / 1326), caption: "Withdrawing" },
             ],
           },
           { type: "media", media: slot("Portfolio overview dashboard"), caption: "The portfolio view." },
