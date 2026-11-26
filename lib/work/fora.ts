@@ -9,6 +9,15 @@ const slot = (label: string, ratio = 16 / 10, fit?: Media["fit"]): Media => ({
   fit,
 });
 
+/** Real screen export in public/work/fora/, shown whole on the app's background colour */
+const shot = (name: string, label: string, ratio = 1): Media => ({
+  src: `/work/fora/${name}.jpg`,
+  label,
+  ratio,
+  bg: "#F8F9FB",
+  fit: "contain",
+});
+
 export const fora: CaseStudy = {
   slug: "fora",
   tags: ["Fintech", "Wealth management", "Web & mobile", "2021 – 2026"],
@@ -46,13 +55,13 @@ export const fora: CaseStudy = {
     {
       type: "statement",
       label: "Finding a fund",
-      text: "Clients told us they couldn't tell funds apart, so each one now has its own page with what it invests in, the rate and the minimum.",
+      text: "Clients told us they struggled to discover which funds were available to them. I then designed a dedicated Funds page that brings all available investments into one place, with clear information to help clients understand and compare their options.",
     },
     {
       type: "grid",
       items: [
-        { media: slot("Funds list", 4 / 3), caption: "All of Kudy's funds in one list, from Eurobonds to mutual funds." },
-        { media: slot("Fund detail page", 4 / 3), caption: "The fund page answers the questions clients used to email about." },
+        { media: shot("funds-list", "Funds list"), caption: "Every available fund in one place, with its status, rate and minimums." },
+        { media: shot("fund-detail", "Fund detail page"), caption: "The fund page answers the questions clients used to email about." },
       ],
     },
     {
@@ -202,8 +211,8 @@ export const fora: CaseStudy = {
           {
             type: "grid",
             items: [
-              { media: slot("Funds list", 4 / 3), caption: "Funds" },
-              { media: slot("Fund detail page", 4 / 3), caption: "Fund details" },
+              { media: shot("funds-list", "Funds list"), caption: "Funds" },
+              { media: shot("fund-detail", "Fund detail page"), caption: "Fund details" },
             ],
           },
           {
