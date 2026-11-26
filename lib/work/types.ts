@@ -35,6 +35,8 @@ export type Block =
   /** Pulled-out insight or quote */
   | { type: "quote"; text: string; by?: string };
 
+export type Fact = { label: string; value: string; href?: string };
+
 export type Chapter = { id: string; title: string; blocks: Block[] };
 
 export type CaseStudy = {
@@ -45,7 +47,8 @@ export type CaseStudy = {
   title: string;
   /** One sentence: what it is and who it's for */
   summary: string;
-  facts: { label: string; value: string }[];
+  /** Role, team, year... A fact with `href` shows as a button instead (e.g. a live website) */
+  facts: Fact[];
   hero: Media;
   /** The 30-second version */
   short: { product: string; problem: string; outcome: string };

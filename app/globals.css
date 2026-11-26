@@ -585,6 +585,20 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 }
 .wk-facts dt { font: 400 12px/16px var(--mono); text-transform: uppercase; color: rgba(236, 240, 228, 0.6); }
 .wk-facts dd { margin-top: 8px; font: 400 18px/24px var(--body); color: var(--white); }
+.wk-fact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 20px;
+  border-radius: 30px;
+  background: var(--accent);
+  color: var(--ink);
+  font: 400 14px/16px var(--mono);
+  text-transform: uppercase;
+}
+.wk-fact-btn span { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+.wk-fact-btn:hover span { transform: translate(2px, -2px); }
 
 /* ---------- Media ---------- */
 .wk-media { position: relative; overflow: hidden; border-radius: 20px; }

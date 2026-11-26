@@ -11,15 +11,15 @@ const slot = (label: string, ratio = 16 / 10, fit?: Media["fit"]): Media => ({
 
 export const fora: CaseStudy = {
   slug: "fora",
-  tags: ["Fintech", "Wealth management", "Web & mobile", "2022 – 2024"],
+  tags: ["Fintech", "Wealth management", "Web & mobile", "2021 – 2026"],
   title: "Fora",
   summary:
     "I led the vision for reimagining Kudy’s digital investment experience, designing a new platform that made it easier for high-net-worth clients to discover investment opportunities, invest, and manage their portfolios. Kudy is a global alternative investment manager providing financial services and investment solutions to high-net-worth individuals.",
   facts: [
-    { label: "Role", value: "Product Designer, design lead" },
-    { label: "Team", value: "1 designer, 1 PM, 6 engineers" },
-    { label: "Timeline", value: "2022 – 2024, launched late 2024" },
-    { label: "Delivered", value: "Design system, component library, hi-fi designs, prototypes" },
+    { label: "Role", value: "Lead Designer" },
+    { label: "Team", value: "1 PM, 6 engineers" },
+    { label: "Prototype / Live website", value: "Live Website", href: "https://www.kudy.io" },
+    { label: "Year", value: "2021 – 2026" },
   ],
   hero: {
     src: "/videos/fora.mp4",
@@ -135,7 +135,7 @@ export const fora: CaseStudy = {
               "Kudy is an alternative investment manager, licensed in Luxembourg and, since 2023, by Nigeria's SEC. It gives clients access to funds like Eurobonds and hedge funds, in dollars and naira.",
               "It didn't start that way. Kudy began as a private investment club, and an account manager looked after every member. If you wanted to put money into a fund, take some out or understand how a fund worked, you messaged them and waited.",
               "That was fine with a small group of people who knew each other. As Kudy grew, it became the bottleneck. More clients meant more messages, longer waits and an operations team spending most of its time on requests that didn't really need a person.",
-              "Fora was our answer. I was the only designer on it, working with a product manager and six engineers from 2022 until it launched in late 2024. I designed the product end to end, including its visual identity and the design system it's built on.",
+              "Fora was our answer. I've been the lead designer on it since 2021, working with a product manager and six engineers. It launched in late 2024. I designed the product end to end, including its visual identity and the design system it's built on.",
             ],
           },
           { type: "media", media: slot("Fora on web and mobile, side by side") },
