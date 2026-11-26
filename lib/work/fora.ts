@@ -10,12 +10,13 @@ const slot = (label: string, ratio = 16 / 10, fit?: Media["fit"]): Media => ({
 });
 
 /** Real screen export in public/work/fora/, shown whole on the app's background colour */
-const shot = (name: string, label: string, ratio = 1): Media => ({
+const shot = (name: string, label: string, ratio = 4 / 5): Media => ({
   src: `/work/fora/${name}.jpg`,
   label,
   ratio,
   bg: "#F8F9FB",
   fit: "contain",
+  inset: 6,
 });
 
 export const fora: CaseStudy = {
