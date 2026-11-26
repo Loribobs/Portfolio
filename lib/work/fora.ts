@@ -95,8 +95,8 @@ export const fora: CaseStudy = {
     },
     {
       type: "media",
-      media: slot("Portfolio overview dashboard"),
-      caption: "Every holding across funds and currencies on one screen.",
+      media: { src: "/work/fora/overview-web.jpg", label: "Fora overview dashboard on web", ratio: 2400 / 1800, bg: "#F8F9FB" },
+      caption: "Recent transactions and portfolio balance are seen at a glance.",
     },
     {
       type: "statement",
@@ -234,7 +234,7 @@ export const fora: CaseStudy = {
               { media: rec("sell-fund", "Selling a fund", 970 / 1326), caption: "Withdrawing" },
             ],
           },
-          { type: "media", media: slot("Portfolio overview dashboard"), caption: "The portfolio view." },
+          { type: "media", media: { src: "/work/fora/overview-web.jpg", label: "Fora overview dashboard on web", ratio: 2400 / 1800, bg: "#F8F9FB" }, caption: "Recent transactions and portfolio balance are seen at a glance." },
         ],
       },
       {
