@@ -129,7 +129,7 @@ export const fora: CaseStudy = {
       type: "grid",
       items: [
         { media: shot("kudy-kredit", "Requesting a Kudy Kredit loan"), caption: "Users enter any amount and see how much they'll be paying back instantly" },
-        { media: slot("Referral rewards", 4 / 3), caption: "Referral rewards for clients who bring someone in." },
+        { media: rec("withdraw", "Withdrawing to a saved bank account", 1000 / 1250), caption: "Quick withdrawals with saved bank accounts" },
       ],
     },
     { type: "statement", text: "More screens" },
@@ -308,7 +308,7 @@ export const fora: CaseStudy = {
             type: "grid",
             items: [
               { media: shot("kudy-kredit", "Requesting a Kudy Kredit loan"), caption: "Kudy Kredit" },
-              { media: slot("Referral rewards", 4 / 3), caption: "Referral rewards" },
+              { media: rec("withdraw", "Withdrawing to a saved bank account", 1000 / 1250), caption: "Quick withdrawals with saved bank accounts" },
             ],
           },
         ],
