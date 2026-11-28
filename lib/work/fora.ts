@@ -118,13 +118,7 @@ export const fora: CaseStudy = {
       label: "Design system",
       text: "With six engineers building web and mobile at the same time, I needed one set of parts we all worked from, so I built a design system from scratch.",
     },
-    {
-      type: "grid",
-      items: [
-        { media: slot("Design system: colour, type, grid", 4 / 3) },
-        { media: slot("Design system: components (cards, segmented controls, side nav)", 4 / 3) },
-      ],
-    },
+    { type: "media", media: { src: "/work/fora/design-system.jpg", label: "Fora design system: typography, buttons and segmented control", ratio: 2400 / 1707, bg: "#FFFFFF" } },
     {
       type: "statement",
       label: "After launch",
@@ -276,13 +270,7 @@ export const fora: CaseStudy = {
               "It made my own work faster, but the bigger win was for the engineers. They were building from the same parts I was designing with, so there was less back and forth about spacing and states.",
             ],
           },
-          {
-            type: "grid",
-            items: [
-              { media: slot("Design system: colour, type, grid", 4 / 3) },
-              { media: slot("Design system: components", 4 / 3) },
-            ],
-          },
+          { type: "media", media: { src: "/work/fora/design-system.jpg", label: "Fora design system: typography, buttons and segmented control", ratio: 2400 / 1707, bg: "#FFFFFF" } },
         ],
       },
       {
