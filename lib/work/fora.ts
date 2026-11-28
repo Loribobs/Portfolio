@@ -128,7 +128,7 @@ export const fora: CaseStudy = {
     {
       type: "grid",
       items: [
-        { media: slot("Kudy Kredit loan flow", 4 / 3), caption: "Kudy Kredit lets clients borrow against their own portfolio." },
+        { media: shot("kudy-kredit", "Requesting a Kudy Kredit loan"), caption: "Kudy Kredit lets clients borrow against their own portfolio." },
         { media: slot("Referral rewards", 4 / 3), caption: "Referral rewards for clients who bring someone in." },
       ],
     },
@@ -297,7 +297,7 @@ export const fora: CaseStudy = {
           {
             type: "grid",
             items: [
-              { media: slot("Kudy Kredit loan flow", 4 / 3), caption: "Kudy Kredit" },
+              { media: shot("kudy-kredit", "Requesting a Kudy Kredit loan"), caption: "Kudy Kredit" },
               { media: slot("Referral rewards", 4 / 3), caption: "Referral rewards" },
             ],
           },
