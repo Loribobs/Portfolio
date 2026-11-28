@@ -20,11 +20,11 @@ const shot = (name: string, label: string, ratio = 4 / 5): Media => ({
 });
 
 /** Screen recording in public/work/fora/, shown whole on its own light background */
-const rec = (name: string, label: string, videoRatio: number): Media => ({
+const rec = (name: string, label: string, videoRatio: number, ratio = 4 / 5): Media => ({
   src: `/work/fora/${name}.mp4`,
   poster: `/work/fora/posters/${name}.jpg`,
   label,
-  ratio: 4 / 5,
+  ratio,
   videoRatio,
   bg: "#F8F8FA",
   fit: "contain",
@@ -132,12 +132,22 @@ export const fora: CaseStudy = {
         { media: slot("Referral rewards", 4 / 3), caption: "Referral rewards for clients who bring someone in." },
       ],
     },
+    { type: "statement", text: "More screens" },
     {
       type: "grid",
       items: [
-        { media: slot("Mobile screen 1", 9 / 16, "contain") },
-        { media: slot("Mobile screen 2", 9 / 16, "contain") },
-        { media: slot("Mobile screen 3", 9 / 16, "contain") },
+        {
+          media: rec("kai", "KAI, Kudy's AI agent, answering a question about funds", 558 / 992, 9 / 16),
+          caption: "KAI: Kudy's in-house AI agent designed to help with client experience tasks.",
+        },
+        {
+          media: shot("kyc-docs", "Compliance documents and their status", 9 / 16),
+          caption: "Users can check the status of their KYC documents.",
+        },
+        {
+          media: shot("transactions", "Transaction history", 9 / 16),
+          caption: "Transaction history gives users visibility into their recent investment activity.",
+        },
       ],
     },
   ],
