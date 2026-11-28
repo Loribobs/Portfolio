@@ -91,7 +91,7 @@ export const fora: CaseStudy = {
     {
       type: "statement",
       label: "The dashboard",
-      text: "I kept the dashboard deliberately quiet. Most clients open it to check one thing: how their money is doing.",
+      text: "I kept the dashboard focused on what matters most: giving clients a clear view of how their money is performing.",
     },
     {
       type: "media",
@@ -101,12 +101,16 @@ export const fora: CaseStudy = {
     {
       type: "statement",
       label: "Onboarding",
-      text: "Regulators still need ID documents before anyone can invest. We moved that step into the app so it stopped going through an account manager.",
+      text: "We brought KYC and compliance into the platform, allowing clients to complete identity checks and submit required documents digitally. The system also supported Kudy’s regulatory processes by maintaining records for PEP screening and other client compliance requirements.",
     },
     {
       type: "media",
-      media: slot("Onboarding and KYC upload (screen recording)"),
-      caption: "Uploading KYC documents during sign-up.",
+      media: { src: "/work/fora/onboarding.mp4", poster: "/work/fora/posters/onboarding.jpg", label: "Onboarding and KYC on web", ratio: 1600 / 1000, bg: "#F8F8FA" },
+      caption: "Collecting accurate information from users during onboarding",
+    },
+    {
+      type: "media",
+      media: slot("PEP screening (screen recording)"),
     },
     {
       type: "statement",
@@ -250,8 +254,12 @@ export const fora: CaseStudy = {
           },
           {
             type: "media",
-            media: slot("Onboarding and KYC upload (screen recording)"),
-            caption: "Onboarding, from the first screen to ready to invest.",
+            media: { src: "/work/fora/onboarding.mp4", poster: "/work/fora/posters/onboarding.jpg", label: "Onboarding and KYC on web", ratio: 1600 / 1000, bg: "#F8F8FA" },
+            caption: "Collecting accurate information from users during onboarding",
+          },
+          {
+            type: "media",
+            media: slot("PEP screening (screen recording)"),
           },
         ],
       },
