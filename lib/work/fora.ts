@@ -116,7 +116,7 @@ export const fora: CaseStudy = {
     {
       type: "statement",
       label: "Design system",
-      text: "With six engineers building web and mobile at the same time, I needed one set of parts we all worked from, so I built a design system from scratch.",
+      text: "As Fora evolved across web and mobile, we needed a more consistent foundation that could scale with the growing product. I developed a design system that brought typography, colour, UI components, and interaction patterns into one cohesive visual language, making it easier to maintain consistency and move faster as new features and products were introduced.",
     },
     { type: "media", media: { src: "/work/fora/design-system.jpg", label: "Fora design system: typography, buttons and segmented control", ratio: 2400 / 1707, bg: "#FFFFFF" }, caption: "Typography, buttons, and segmented control." },
     { type: "media", media: { src: "/work/fora/design-system-2.jpg", label: "Fora design system: colours, date pickers, file upload and shadows", ratio: 2400 / 1707, bg: "#FFFFFF" }, caption: "Colours, date picker and more" },
