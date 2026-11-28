@@ -110,7 +110,8 @@ export const fora: CaseStudy = {
     },
     {
       type: "media",
-      media: slot("PEP screening (screen recording)"),
+      media: { src: "/work/fora/pep-web.jpg", label: "Politically exposed persons form on web", ratio: 2000 / 1500, bg: "#F8F9FB" },
+      caption: "In line with regulatory compliance, users can indicate if they are politically exposed persons",
     },
     {
       type: "statement",
@@ -259,7 +260,8 @@ export const fora: CaseStudy = {
           },
           {
             type: "media",
-            media: slot("PEP screening (screen recording)"),
+            media: { src: "/work/fora/pep-web.jpg", label: "Politically exposed persons form on web", ratio: 2000 / 1500, bg: "#F8F9FB" },
+            caption: "In line with regulatory compliance, users can indicate if they are politically exposed persons",
           },
         ],
       },
