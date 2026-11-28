@@ -118,7 +118,8 @@ export const fora: CaseStudy = {
       label: "Design system",
       text: "With six engineers building web and mobile at the same time, I needed one set of parts we all worked from, so I built a design system from scratch.",
     },
-    { type: "media", media: { src: "/work/fora/design-system.jpg", label: "Fora design system: typography, buttons and segmented control", ratio: 2400 / 1707, bg: "#FFFFFF" } },
+    { type: "media", media: { src: "/work/fora/design-system.jpg", label: "Fora design system: typography, buttons and segmented control", ratio: 2400 / 1707, bg: "#FFFFFF" }, caption: "Typography, buttons, and segmented control." },
+    { type: "media", media: { src: "/work/fora/design-system-2.jpg", label: "Fora design system: colours, date pickers, file upload and shadows", ratio: 2400 / 1707, bg: "#FFFFFF" }, caption: "Colours, date picker and more" },
     {
       type: "statement",
       label: "After launch",
@@ -270,7 +271,8 @@ export const fora: CaseStudy = {
               "It made my own work faster, but the bigger win was for the engineers. They were building from the same parts I was designing with, so there was less back and forth about spacing and states.",
             ],
           },
-          { type: "media", media: { src: "/work/fora/design-system.jpg", label: "Fora design system: typography, buttons and segmented control", ratio: 2400 / 1707, bg: "#FFFFFF" } },
+          { type: "media", media: { src: "/work/fora/design-system.jpg", label: "Fora design system: typography, buttons and segmented control", ratio: 2400 / 1707, bg: "#FFFFFF" }, caption: "Typography, buttons, and segmented control." },
+          { type: "media", media: { src: "/work/fora/design-system-2.jpg", label: "Fora design system: colours, date pickers, file upload and shadows", ratio: 2400 / 1707, bg: "#FFFFFF" }, caption: "Colours, date picker and more" },
         ],
       },
       {
