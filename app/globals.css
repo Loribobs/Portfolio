@@ -646,7 +646,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .wk-body { margin-top: 200px; display: flex; flex-direction: column; gap: 32px; }
 .wk-statement { margin-top: 136px; margin-bottom: 24px; }
 .wk-statement:first-child { margin-top: 0; }
-.wk-statement-text { margin-top: 24px; max-width: 1000px; font: 500 54px/60px var(--body); color: var(--white); }
+.wk-statement-text { margin-top: 24px; font: 500 32px/40px var(--body); color: var(--white); }
 .wk-grid { display: grid; gap: 32px; align-items: start; }
 .wk-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .wk-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
