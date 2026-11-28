@@ -128,7 +128,7 @@ export const fora: CaseStudy = {
     {
       type: "grid",
       items: [
-        { media: shot("kudy-kredit", "Requesting a Kudy Kredit loan"), caption: "Kudy Kredit lets clients borrow against their own portfolio." },
+        { media: shot("kudy-kredit", "Requesting a Kudy Kredit loan"), caption: "Users enter any amount and see how much they'll be paying back instantly" },
         { media: slot("Referral rewards", 4 / 3), caption: "Referral rewards for clients who bring someone in." },
       ],
     },
