@@ -13,8 +13,8 @@ export default function NextProject({ slug }: { slug: string }) {
 
   if (!next) {
     return (
-      <section className="wk-next wrap">
-        <p className="wk-label">[ More work ]</p>
+      <section className="wk-next">
+        <p className="wk-label wrap">[ More work ]</p>
         <Link href="/#work" className="wk-next-link">
           <span className="wk-next-title">All projects</span>
           <span className="wk-next-arrow" aria-hidden="true">→</span>
@@ -24,8 +24,8 @@ export default function NextProject({ slug }: { slug: string }) {
   }
 
   return (
-    <section className="wk-next wrap">
-      <p className="wk-label">[ Next project ]</p>
+    <section className="wk-next">
+      <p className="wk-label wrap">[ Next project ]</p>
       <Link href={`/work/${next.slug}`} className="wk-next-link">
         <span className="wk-next-title">{next.title}</span>
         <span className="wk-next-arrow" aria-hidden="true">→</span>
