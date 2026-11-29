@@ -220,7 +220,8 @@ export const fora: CaseStudy = {
             type: "text",
             paragraphs: [
               "Most of what clients do in Fora comes down to three things: find a fund, put money in or take it out, and check how they're doing. I built the dashboard around those and kept everything else out of the way.",
-              "Each fund has its own page with what it invests in, its rate and its minimum. The goal was that a client could compare a Eurobond fund with a mutual fund without needing someone to explain the difference. Subscribing and selling happen from that page, in dollars or naira.",
+              "Each fund has its own dedicated page, giving clients a clear view of what the fund invests in, its rate of return, and other key information they need to evaluate an opportunity. The goal was to make the information clear enough for clients to understand their options and make more informed investment decisions without relying on an account manager.",
+              "Because Kudy serves clients investing across different markets, currencies, and regions, the experience also needed to support international transactions. I designed the investment flow around an integrated payment system that allows clients to deposit and withdraw funds while accounting for the different currencies used across the platform.",
             ],
           },
           {
