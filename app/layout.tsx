@@ -23,7 +23,14 @@ const prePaint = `(function(){var d=document.documentElement;d.classList.add('js
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`} suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${GeistSans.variable} ${GeistMono.variable}`}
+      // keeps smooth scrolling for in-page links, but lets Next jump straight to the top
+      // when opening a new page (otherwise it visibly scrolls up from where you were)
+      data-scroll-behavior="smooth"
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: prePaint }} />
       </head>
