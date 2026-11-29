@@ -47,12 +47,9 @@ export default async function CaseStudyPage({ params }: Params) {
             <span>[ Full case study ]</span>
             <span>[ {readingMinutes(c)} min read ]</span>
           </p>
-          <h1 className="wk-title wk-title-sm" data-split>
-            {full.title}
+          <h1 className="wk-title" data-split>
+            {c.title}
           </h1>
-          <p className="wk-summary" data-split style={{ "--step": "18ms", "--d": "0.15s" } as React.CSSProperties}>
-            {full.standfirst}
-          </p>
           <Facts facts={c.facts} />
         </header>
 
