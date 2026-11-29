@@ -1,5 +1,4 @@
 import Link from "next/link";
-import MediaFrame from "./MediaFrame";
 import { caseStudies } from "@/lib/work";
 import { projects } from "@/lib/content";
 
@@ -16,8 +15,9 @@ export default function NextProject({ slug }: { slug: string }) {
     return (
       <section className="wk-next wrap">
         <p className="wk-label">[ More work ]</p>
-        <Link href="/#work" className="wk-next-title">
-          All projects <span aria-hidden="true">→</span>
+        <Link href="/#work" className="wk-next-link">
+          <span className="wk-next-title">All projects</span>
+          <span className="wk-next-arrow" aria-hidden="true">→</span>
         </Link>
       </section>
     );
@@ -27,10 +27,8 @@ export default function NextProject({ slug }: { slug: string }) {
     <section className="wk-next wrap">
       <p className="wk-label">[ Next project ]</p>
       <Link href={`/work/${next.slug}`} className="wk-next-link">
-        <span className="wk-next-title">
-          {next.title} <span aria-hidden="true">→</span>
-        </span>
-        <MediaFrame media={next.hero} />
+        <span className="wk-next-title">{next.title}</span>
+        <span className="wk-next-arrow" aria-hidden="true">→</span>
       </Link>
     </section>
   );
