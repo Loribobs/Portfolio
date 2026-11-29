@@ -7,6 +7,7 @@ import { useEffect, useRef } from "react";
  * - The dot follows the pointer exactly; the ring trails slightly behind.
  * - The ring grows over links and buttons.
  * - Over anything marked data-cursor="locked" (projects without a page yet) it shows a padlock.
+ * - Over anything marked data-cursor="next" (the Next project block) it becomes a filled circle reading "Next".
  * - Uses mix-blend-mode: difference so it stays visible on light and dark areas.
  * - Only on devices with a mouse/trackpad; touch screens keep their normal behaviour.
  */
@@ -43,9 +44,11 @@ export default function Cursor() {
     const onOver = (e: Event) => {
       const t = e.target as Element | null;
       const locked = !!t?.closest("[data-cursor='locked']");
+      const next = !!t?.closest("[data-cursor='next']");
       ring.classList.toggle("is-locked", locked);
-      dot.classList.toggle("is-hidden", locked);
-      ring.classList.toggle("is-hover", !locked && !!t?.closest("a, button, [role='button'], input, textarea, select, label"));
+      ring.classList.toggle("is-next", next);
+      dot.classList.toggle("is-hidden", locked || next);
+      ring.classList.toggle("is-hover", !locked && !next && !!t?.closest("a, button, [role='button'], input, textarea, select, label"));
     };
     const onLeave = () => document.documentElement.classList.remove("cursor-visible");
     const onDown = () => ring.classList.add("is-down");
@@ -75,6 +78,7 @@ export default function Cursor() {
           <path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
           <circle cx="12" cy="16" r="1.4" fill="currentColor" />
         </svg>
+        <span className="cursor-next">Next</span>
       </div>
       <div className="cursor-dot" ref={dotRef} aria-hidden="true" />
     </>

@@ -14,7 +14,7 @@ export default function NextProject({ slug }: { slug: string }) {
   if (!next) {
     return (
       <section className="wk-next">
-        <Link href="/#work" className="wk-next-link">
+        <Link href="/#work" className="wk-next-link" data-cursor="next">
           <span className="wk-next-body">
             <span className="wk-label">[ More work ]</span>
             <span className="wk-next-title">All projects</span>
@@ -26,7 +26,7 @@ export default function NextProject({ slug }: { slug: string }) {
 
   return (
     <section className="wk-next">
-      <Link href={`/work/${next.slug}`} className="wk-next-link">
+      <Link href={`/work/${next.slug}`} className="wk-next-link" data-cursor="next">
         <span className="wk-next-body">
           <span className="wk-label">[ Next project ]</span>
           <span className="wk-next-title">{next.title}</span>

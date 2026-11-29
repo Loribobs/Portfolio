@@ -476,6 +476,23 @@ html.cursor-visible .cursor-ring, html.cursor-visible .cursor-dot { opacity: 1; 
   backdrop-filter: blur(6px);
 }
 .cursor-ring.is-locked .cursor-lock { opacity: 1; transform: none; }
+/* "Next" cursor over the Next project block: a filled dark circle with the word inside */
+.cursor-next {
+  position: absolute;
+  font: 500 14px/1 var(--mono);
+  text-transform: uppercase;
+  color: var(--accent);
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.25s, transform 0.35s cubic-bezier(0.22,1,0.36,1);
+}
+.cursor-ring.is-next {
+  width: 96px; height: 96px; margin: -48px 0 0 -48px;
+  mix-blend-mode: normal;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.cursor-ring.is-next .cursor-next { opacity: 1; transform: none; }
 .cursor-dot.is-hidden { opacity: 0 !important; }
 .cursor-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; background: #fff; transition: opacity .2s; }
 @media (hover: none) { .cursor-ring, .cursor-dot { display: none; } }
