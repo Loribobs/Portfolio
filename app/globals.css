@@ -6,7 +6,7 @@
   --cream: #ecf0e4;
   --white: #ffffff;
   --accent: #ffe6a7; /* primary brand colour (buttons, play icon, marble swirls) */
-  --accent-2: #ffb5a0; /* secondary colour (Next project block, button hover) */
+  --accent-2: #0b475b; /* secondary colour: deep teal (Next project block, button hover) */
   --ink: #080808;
   --line: rgba(236, 240, 228, 0.16);
   --pad: 64px;
@@ -40,12 +40,13 @@ h1, h2, h3, h4 { font-weight: inherit; }
   color: var(--ink);
   font: 400 14px/16px var(--mono);
   white-space: nowrap;
-  transition: background-color 0.3s;
+  transition: background-color 0.3s, color 0.3s;
 }
 button.btn { border: 0; cursor: pointer; }
 @media (hover: hover) {
-  .btn:hover, .wk-fact-btn:hover, .play-btn:hover .play-icon { background: var(--accent-2); }
+  .btn:hover, .wk-fact-btn:hover, .play-btn:hover .play-icon { background: var(--accent-2); color: var(--cream); }
 }
+
 .copy-label { display: grid; justify-items: center; }
 .copy-label > span { grid-area: 1 / 1; }
 
@@ -70,7 +71,7 @@ button.btn { border: 0; cursor: pointer; }
   .copy-btn:hover .copy-eye-ball { r: 7px; }
   .copy-btn:hover .copy-eye-pupil { r: 3.6px; }
   .copy-btn:hover .copy-eye-glint { r: 1.3px; }
-  .copy-btn:hover .copy-eye-rays path { opacity: 1; transform: none; }
+  .copy-btn:hover .copy-eye-rays path { opacity: 1; transform: none; stroke: var(--cream); }
   .copy-btn:hover .copy-eye-rays { animation: eye-sparkle 0.9s ease-in-out infinite alternate; }
 }
 @keyframes eye-sparkle { from { opacity: 1; } to { opacity: 0.45; } }
@@ -203,7 +204,7 @@ button.btn { border: 0; cursor: pointer; }
   border-radius: 50%;
   background: var(--accent);
   color: var(--ink);
-  transition: background-color 0.3s;
+  transition: background-color 0.3s, color 0.3s;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -670,7 +671,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
   color: var(--ink);
   font: 400 14px/16px var(--mono);
   text-transform: uppercase;
-  transition: background-color 0.3s;
+  transition: background-color 0.3s, color 0.3s;
 }
 .wk-fact-btn span { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
 .wk-fact-btn:hover span { transform: translate(2px, -2px); }
@@ -755,10 +756,10 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
   gap: 32px;
   padding: 80px var(--pad);
   background: var(--accent-2);
-  color: var(--ink);
+  color: var(--white);
 }
 .wk-next-body { display: flex; flex-direction: column; gap: 24px; }
-.wk-next-body .wk-label { color: var(--ink); }
+.wk-next-body .wk-label { color: var(--cream); }
 .wk-next-title { font: 900 100px/0.9 var(--sans); text-transform: uppercase; }
 /* ---------- Full case study ---------- */
 .wk-progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 60; pointer-events: none; }
