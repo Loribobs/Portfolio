@@ -787,13 +787,13 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .wk-toc a.is-active { color: var(--white); }
 .wk-toc a.is-active span { color: var(--accent); }
 
-.wk-chapters { max-width: 920px; display: flex; flex-direction: column; gap: 200px; }
+.wk-chapters { min-width: 0; display: flex; flex-direction: column; gap: 200px; }
 .wk-chapter { scroll-margin-top: 120px; }
 .wk-chapter > * + * { margin-top: 48px; }
 .wk-chapter > .wk-chapter-title { margin-top: 16px; }
 .wk-chapter-n { font: 400 14px/16px var(--mono); color: var(--accent); }
 .wk-chapter-title { font: 900 64px/68px var(--sans); text-transform: uppercase; color: var(--white); }
-.wk-text p { max-width: 68ch; font: 400 20px/32px var(--body); color: var(--cream); }
+.wk-text p { font: 400 20px/32px var(--body); color: var(--cream); }
 .wk-text p + p { margin-top: 24px; }
 .wk-text-heading { font: 700 24px/32px var(--body); color: var(--white); margin-bottom: 16px; }
 .wk-points { list-style: none; border-bottom: 1px solid var(--line); }
@@ -805,9 +805,9 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 }
 .wk-point-n { font: 400 14px/30px var(--mono); color: var(--accent); }
 .wk-point-title { font: 700 22px/30px var(--body); color: var(--white); }
-.wk-point-body { margin-top: 8px; max-width: 64ch; font: 400 18px/28px var(--body); color: var(--cream); }
+.wk-point-body { margin-top: 8px; font: 400 18px/28px var(--body); color: var(--cream); }
 .wk-quote { border-left: 2px solid var(--accent); padding-left: 32px; }
-.wk-quote p { max-width: 820px; font: 500 36px/44px var(--body); color: var(--white); }
+.wk-quote p { font: 500 36px/44px var(--body); color: var(--white); }
 .wk-quote cite { display: block; margin-top: 16px; font: 400 13px/20px var(--mono); font-style: normal; color: var(--cream); }
 .wk-chapter .wk-stats-block, .wk-chapter .wk-figure, .wk-chapter .wk-grid { margin-top: 48px; }
 

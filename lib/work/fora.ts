@@ -169,7 +169,7 @@ export const fora: CaseStudy = {
               "I’ve been the lead designer on Fora since 2021, working closely with a product manager and engineering team to turn Kudy’s investment services into a connected digital experience across web and mobile. The platform launched in late 2021, giving clients more control over their investments while reducing the reliance on account managers for everyday tasks.",
             ],
           },
-          { type: "media", media: slot("Fora on web and mobile, side by side") },
+          { type: "media", media: { src: "/work/fora/devices.jpg", ratio: 2400 / 1056, label: "Fora on web and mobile, side by side", bg: "#F5F8FF" } },
         ],
       },
       {
