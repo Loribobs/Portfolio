@@ -194,20 +194,20 @@ export const fora: CaseStudy = {
       },
       {
         id: "principles",
-        title: "What every screen had to do",
+        title: "Product Decisions",
         blocks: [
           {
             type: "text",
             paragraphs: [
-              "The goal we agreed on was simple to say and harder to design: give clients enough information to make their own decisions, let them invest and withdraw without help, and make it easy to see where their money is. I wrote it down as three checks I used in every review:",
+              "Before designing any screens, I worked out the decisions that would shape the whole product. Three of them mattered more than the rest.",
             ],
           },
           {
             type: "points",
             items: [
-              { title: "Does the fund explain itself?", body: "If a client would still need to ask what something means, the screen isn't finished." },
-              { title: "Can they finish without us?", body: "Subscribing and selling should work from start to end inside the product." },
-              { title: "Is this the first place they'd go?", body: "The dashboard had to be where clients went first, not what they tried when their account manager was busy." },
+              { title: "Funds should explain themselves", body: "Clients relied on their account manager to tell them what a fund invested in and whether it suited them. I wanted every fund to have its own page with enough detail to compare options and decide without asking anyone." },
+              { title: "Moving money shouldn’t need a person", body: "Subscribing, selling and withdrawing all used to go through an account manager. I wanted clients to finish each one inside Fora, with every available payment option and saved bank accounts, so nothing depended on someone replying to an email." },
+              { title: "The dashboard should be the first place clients go", body: "It was tempting to put everything on the dashboard. I kept it focused on how clients’ money is performing, with their portfolio balance and recent transactions at a glance, so it became where they checked first, not a fallback when their account manager was busy." },
             ],
           },
         ],
