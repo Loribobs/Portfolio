@@ -158,15 +158,15 @@ export const fora: CaseStudy = {
     chapters: [
       {
         id: "setting",
-        title: "Where Kudy started",
+        title: "Context",
         blocks: [
           {
             type: "text",
             paragraphs: [
-              "Kudy is an alternative investment manager, licensed in Luxembourg and, since 2023, by Nigeria's SEC. It gives clients access to investments like Eurobonds and mutual funds, in dollars and naira.",
-              "It didn't start that way. Kudy began as a private investment club, and an account manager looked after every member. If you wanted to put money into a fund, take some out or understand how a fund worked, you messaged them and waited.",
-              "That was fine with a small group of people who knew each other. As Kudy grew, it became the bottleneck. More clients meant more messages, longer waits and an operations team spending most of its time on requests that didn't really need a person.",
-              "Fora was our answer. I've been the lead designer on it since 2021, working with a product manager and six engineers. It launched in late 2024. I designed the product end to end, including its visual identity and the design system it's built on.",
+              "Kudy is an alternative investment manager licensed in Luxembourg and, since 2023, by Nigeria’s SEC. It gives clients access to investments such as Eurobonds and mutual funds across different currencies.",
+              "But Kudy didn’t start this way. It began as a private investment club where each member was supported by an account manager. If you wanted to invest in a fund, withdraw money, or understand how an investment worked, you had to contact your account manager and wait for them to handle it.",
+              "That model worked when Kudy had a small, closely connected group of clients. As the business grew, however, the account-manager model became a bottleneck. More clients meant more requests, longer response times, and an operations team spending much of its time handling tasks that could be managed digitally.",
+              "I’ve been the lead designer on Fora since 2021, working closely with a product manager and engineering team to turn Kudy’s investment services into a connected digital experience across web and mobile. The platform launched in late 2021, giving clients more control over their investments while reducing the reliance on account managers for everyday tasks.",
             ],
           },
           { type: "media", media: slot("Fora on web and mobile, side by side") },
