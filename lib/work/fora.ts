@@ -227,15 +227,15 @@ export const fora: CaseStudy = {
           {
             type: "grid",
             items: [
-              { media: shot("funds-list", "Funds list"), caption: "Funds" },
-              { media: shot("fund-detail", "Fund detail page"), caption: "Fund details" },
+              { media: shot("funds-list", "Funds list"), caption: "A list of available Funds a user can invest in" },
+              { media: shot("fund-detail", "Fund detail page"), caption: "All information needed to make an investment decision is shown to the user" },
             ],
           },
           {
             type: "grid",
             items: [
-              { media: rec("buy-fund", "Subscribing to a fund", 826 / 1080), caption: "Investing" },
-              { media: rec("sell-fund", "Selling a fund", 970 / 1326), caption: "Withdrawing" },
+              { media: rec("buy-fund", "Subscribing to a fund", 826 / 1080), caption: "Access to multiple payment methods" },
+              { media: rec("sell-fund", "Selling a fund", 970 / 1326), caption: "Users can sell their fund with a click of a button" },
             ],
           },
           { type: "media", media: { src: "/work/fora/overview-web.jpg", label: "Fora overview dashboard on web", ratio: 2400 / 1800, bg: "#F8F9FB" }, caption: "Recent transactions and portfolio balance are seen at a glance." },
