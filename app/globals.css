@@ -452,34 +452,35 @@ button.btn { border: 0; cursor: pointer; }
 
 /* ---------- Custom cursor (mouse/trackpad only) ---------- */
 html.has-cursor, html.has-cursor * { cursor: none !important; }
+/* liquid blob: circles melted together by the #cursor-goo SVG filter (see components/Cursor.tsx) */
+.cursor-goo {
+  position: fixed; inset: 0; z-index: 9999;
+  pointer-events: none;
+  mix-blend-mode: difference; /* white over dark areas, inverted over light ones */
+  opacity: 0;
+  transition: opacity .25s;
+}
+html.cursor-visible .cursor-goo { opacity: 1; }
+html.cursor-special .cursor-goo { opacity: 0; }
+.cursor-goo-inner { position: absolute; inset: 0; filter: url(#cursor-goo); }
+.cursor-blob {
+  position: absolute; top: 0; left: 0;
+  border-radius: 50%;
+  background: #fff;
+  transition: width .3s, height .3s, margin .3s;
+}
+html.cursor-down .cursor-blob.is-head { background: #fff; width: 14px !important; height: 14px !important; margin: -7px 0 0 -7px !important; }
+
+/* holds the padlock and "Next" states; invisible the rest of the time */
 .cursor-ring {
   position: fixed; top: 0; left: 0; z-index: 9999;
   pointer-events: none; border-radius: 50%;
-  mix-blend-mode: difference; opacity: 0;
-}
-html.cursor-visible .cursor-ring { opacity: 1; }
-/* a single filled circle; "difference" turns it dark over light areas and light over dark ones */
-.cursor-ring {
   width: 16px; height: 16px; margin: -8px 0 0 -8px;
-  background: #fff;
   border: 1px solid transparent;
-  transition: width .3s cubic-bezier(.22,1,.36,1), height .3s cubic-bezier(.22,1,.36,1), margin .3s cubic-bezier(.22,1,.36,1), background-color .25s, opacity .2s;
+  opacity: 0;
+  transition: width .3s cubic-bezier(.22,1,.36,1), height .3s cubic-bezier(.22,1,.36,1), margin .3s cubic-bezier(.22,1,.36,1), opacity .2s;
 }
-.cursor-ring.is-hover { width: 48px; height: 48px; margin: -24px 0 0 -24px; }
-.cursor-ring.is-down { width: 12px; height: 12px; margin: -6px 0 0 -6px; }
-/* rings that ripple out behind the cursor while it moves */
-.cursor-ripples { position: fixed; inset: 0; z-index: 9998; pointer-events: none; mix-blend-mode: difference; }
-.cursor-ripple {
-  position: absolute;
-  width: 16px; height: 16px; margin: -8px 0 0 -8px;
-  border: 1px solid #fff;
-  border-radius: 50%;
-  animation: cursor-ripple 0.75s cubic-bezier(.22,1,.36,1) forwards;
-}
-@keyframes cursor-ripple {
-  from { transform: scale(1); opacity: 0.7; }
-  to { transform: scale(3.2); opacity: 0; }
-}
+html.cursor-visible .cursor-ring.is-locked, html.cursor-visible .cursor-ring.is-next { opacity: 1; }
 .cursor-ring { display: flex; align-items: center; justify-content: center; color: #fff; }
 .cursor-lock { opacity: 0; transform: scale(0.6); transition: opacity 0.25s, transform 0.35s cubic-bezier(0.22,1,0.36,1); }
 .cursor-ring.is-locked {
@@ -508,7 +509,7 @@ html.cursor-visible .cursor-ring { opacity: 1; }
   border-color: var(--ink);
 }
 .cursor-ring.is-next .cursor-next { opacity: 1; transform: none; }
-@media (hover: none) { .cursor-ring, .cursor-ripples { display: none; } }
+@media (hover: none) { .cursor-ring, .cursor-goo { display: none; } }
 
 /* ---------- Page-load intro (see components/Intro.tsx) ---------- */
 .intro-curtain { display: none; }
