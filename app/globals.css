@@ -251,8 +251,8 @@ button.btn { border: 0; cursor: pointer; }
   gap: 32px;
   align-items: start;
 }
-.about-highlight { font: 700 24px/32px var(--body); color: var(--cream); }
-.about-desc p { font: 400 18px/24px var(--body); color: var(--white); }
+.about-highlight { font: 700 24px/32px var(--body); color: var(--white); }
+.about-desc p { font: 400 18px/24px var(--body); color: var(--cream); }
 .about-desc p + p { margin-top: 40px; }
 .about-desc p:last-child { margin-top: 20px; }
 .about-desc { padding-bottom: 12px; }
@@ -270,7 +270,7 @@ button.btn { border: 0; cursor: pointer; }
 .job-years, .job-company { font: 700 32px/48px var(--body); color: var(--white); }
 .job-role { margin-top: 16px; font: 400 18px/24px var(--body); color: var(--white); }
 .job-location { margin-top: 10px; font: 400 14px/16px var(--mono); color: var(--cream); }
-.job-desc { font: 400 18px/24px var(--body); color: var(--white); }
+.job-desc { font: 400 18px/24px var(--body); color: var(--cream); }
 
 /* ---------- Footer ---------- */
 .footer {
@@ -597,7 +597,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 }
 .wk-title {
   margin-top: 24px;
-  font: 900 220px/0.88 var(--sans);
+  font: 900 180px/0.88 var(--sans);
   text-transform: uppercase;
   color: var(--white);
 }
@@ -679,7 +679,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .wk-body { margin-top: 200px; display: flex; flex-direction: column; gap: 32px; }
 .wk-statement { margin-top: 136px; margin-bottom: 24px; }
 .wk-statement:first-child { margin-top: 0; }
-.wk-statement-text { margin-top: 24px; font: 500 32px/40px var(--body); color: var(--white); }
+.wk-statement-text { margin-top: 24px; font: 500 32px/40px var(--body); color: var(--cream); }
 .wk-grid { display: grid; gap: 32px; align-items: start; }
 .wk-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .wk-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
