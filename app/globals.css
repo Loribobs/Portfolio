@@ -44,6 +44,35 @@ button.btn { border: 0; cursor: pointer; }
 .copy-label { display: grid; justify-items: center; }
 .copy-label > span { grid-area: 1 / 1; }
 
+/* Eye inside the Copy Email button (components/CopyEmail.tsx) */
+.copy-btn { gap: 8px; padding-left: 14px; }
+.copy-eye { flex: none; overflow: visible; transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.copy-eye-ball { fill: #fff; stroke: var(--ink); stroke-width: 1.4; transition: r 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.copy-eye-track { transition: transform 0.12s ease-out; }
+.copy-eye-pupil { fill: var(--ink); transition: r 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.copy-eye-glint { fill: #fff; transition: r 0.3s ease; }
+.copy-eye-rays path {
+  stroke: var(--ink);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  opacity: 0;
+  transform: scale(0.6);
+  transform-origin: 0 0;
+  transition: opacity 0.2s, transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@media (hover: hover) {
+  .copy-btn:hover .copy-eye { transform: scale(1.12); }
+  .copy-btn:hover .copy-eye-ball { r: 7.4px; }
+  .copy-btn:hover .copy-eye-pupil { r: 3.8px; }
+  .copy-btn:hover .copy-eye-glint { r: 1.3px; }
+  .copy-btn:hover .copy-eye-rays path { opacity: 1; transform: none; }
+  .copy-btn:hover .copy-eye-rays { animation: eye-sparkle 0.9s ease-in-out infinite alternate; }
+}
+@keyframes eye-sparkle { from { opacity: 1; } to { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) {
+  .copy-btn:hover .copy-eye-rays { animation: none; }
+}
+
 .mono-label { font: 400 14px/16px var(--mono); color: var(--cream); }
 
 /* ---------- Placeholder ---------- */
