@@ -35,9 +35,6 @@ export default async function ShowcasePage({ params }: Params) {
       <Nav />
       <main className="wk">
         <header className="wk-hero wrap">
-          <Link href="/#work" className="wk-back">
-            <span aria-hidden="true">←</span> All projects
-          </Link>
           <p className="wk-tags" data-reveal>
             {c.tags.map((t) => (
               <span key={t}>[ {t} ]</span>

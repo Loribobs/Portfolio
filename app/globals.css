@@ -573,7 +573,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .wk-label { font: 400 14px/16px var(--mono); color: var(--cream); text-transform: uppercase; }
 
 /* ---------- Header ---------- */
-.wk-hero { padding-top: 150px; }
+.wk-hero { padding-top: 136px; }
 .wk-back {
   display: inline-flex;
   gap: 10px;
@@ -585,8 +585,9 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .wk-back span { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
 .wk-back:hover { color: var(--white); }
 .wk-back:hover span { transform: translateX(-4px); }
+.wk-back + .wk-tags { margin-top: 48px; }
 .wk-tags {
-  margin-top: 64px;
+  margin-top: 0;
   display: flex;
   flex-wrap: wrap;
   gap: 8px 16px;
@@ -788,8 +789,9 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 
 /* ---------- Phone ---------- */
 @media (max-width: 809px) {
-  .wk-hero { padding-top: 112px; }
-  .wk-tags { margin-top: 48px; font-size: 12px; }
+  .wk-hero { padding-top: 100px; }
+  .wk-tags { font-size: 12px; }
+  .wk-back + .wk-tags { margin-top: 32px; }
   .wk-title { font-size: min(96px, 19vw); line-height: 0.9; overflow-wrap: anywhere; }
   .wk-title-sm { font-size: 38px; line-height: 40px; }
   .wk-summary { margin-top: 24px; font-size: 20px; line-height: 28px; }
