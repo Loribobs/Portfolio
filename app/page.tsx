@@ -3,6 +3,7 @@ import HeroTitle from "@/components/HeroTitle";
 import ReelSection from "@/components/ReelSection";
 import Placeholder from "@/components/Placeholder";
 import Video from "@/components/Video";
+import FluidMedia from "@/components/FluidMedia";
 import Footer from "@/components/Footer";
 import MaybeLink from "@/components/MaybeLink";
 import Intro from "@/components/Intro";
@@ -41,7 +42,7 @@ export default function Home() {
                     style={{ "--d": `${i * 0.12}s` } as React.CSSProperties}
                   >
                     <MaybeLink href={getCaseStudy(p.slug) ? `/work/${p.slug}` : undefined} className="card-link">
-                    <div
+                    <FluidMedia
                       className="card-media"
                       style={{ "--m-ratio": p.mobileRatio, background: p.color } as React.CSSProperties}
                     >
@@ -56,7 +57,7 @@ export default function Home() {
                       ) : (
                         <Placeholder label={p.title} color={p.color} light={p.light} />
                       )}
-                    </div>
+                    </FluidMedia>
                     <div className="card-text">
                       <h3 className="card-title">{p.title}</h3>
                       <p className="card-desc">{p.description}</p>

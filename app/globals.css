@@ -565,10 +565,15 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 /* =================== Project pages (app/work) =================== */
 .card-link { display: block; }
 .card-link .media-video, .wk-next-link .wk-media > * { transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
-@media (hover: hover) {
-  a.card-link:hover .media-video { transform: scale(1.03); }
-  a.card-link:hover .media-video.is-contain { transform: scale(1.05); }
+/* fluid warp on project cards (components/FluidMedia.tsx) */
+.fluid-media { position: relative; }
+.fluid-media-canvas {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.35s ease;
 }
+.fluid-media.is-fluid .fluid-media-canvas { opacity: 1; }
 
 .wk-label { font: 400 14px/16px var(--mono); color: var(--cream); text-transform: uppercase; }
 
