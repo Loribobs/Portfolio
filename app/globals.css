@@ -541,7 +541,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .wk-label { font: 400 14px/16px var(--mono); color: var(--cream); text-transform: uppercase; }
 
 /* ---------- Header ---------- */
-.wk-hero { padding-top: 200px; }
+.wk-hero { padding-top: 150px; }
 .wk-back {
   display: inline-flex;
   gap: 10px;
@@ -756,7 +756,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 
 /* ---------- Phone ---------- */
 @media (max-width: 809px) {
-  .wk-hero { padding-top: 140px; }
+  .wk-hero { padding-top: 112px; }
   .wk-tags { margin-top: 48px; font-size: 12px; }
   .wk-title { font-size: min(96px, 19vw); line-height: 0.9; overflow-wrap: anywhere; }
   .wk-title-sm { font-size: 38px; line-height: 40px; }
