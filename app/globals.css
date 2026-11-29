@@ -708,24 +708,20 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .wk-cta-btn:hover span { transform: translateX(4px); }
 
 /* ---------- Next project ---------- */
-.wk-next { margin-top: 200px; }
+.wk-next { margin-top: 120px; }
 /* next project: a block filled with the primary colour, holding the big title */
 .wk-next-link {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
   gap: 32px;
-  padding: 56px var(--pad);
+  padding: 80px var(--pad);
   background: var(--accent);
   color: var(--ink);
 }
 .wk-next-body { display: flex; flex-direction: column; gap: 24px; }
 .wk-next-body .wk-label { color: var(--ink); }
 .wk-next-title { font: 900 100px/0.9 var(--sans); text-transform: uppercase; }
-.wk-next-arrow { flex: none; font: 400 64px/1 var(--sans); transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
-@media (hover: hover) {
-  .wk-next-link:hover .wk-next-arrow { transform: translateX(12px); }
-}
 /* ---------- Full case study ---------- */
 .wk-progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 60; pointer-events: none; }
 .wk-progress > div { height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; }
@@ -788,8 +784,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
   .wk-statement-text { font-size: 32px; line-height: 40px; }
   .wk-cta-title { font-size: 69px; line-height: 72px; }
   .wk-next-title { font-size: 80px; }
-  .wk-next-link { padding: 40px var(--pad); }
-  .wk-next-arrow { font-size: 48px; }
+  .wk-next-link { padding: 64px var(--pad); }
   .wk-article { grid-template-columns: 1fr; margin-top: 120px; }
   .wk-aside { display: none; }
   .wk-chapters { gap: 160px; }
@@ -839,10 +834,9 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
   .wk-cta { margin-top: 160px; padding-top: 80px; padding-bottom: 80px; }
   .wk-cta-title { font-size: 38px; line-height: 40px; }
   .wk-cta-text { font-size: 16px; line-height: 24px; }
-  .wk-next { margin-top: 120px; }
+  .wk-next { margin-top: 80px; }
   .wk-next-title { font-size: min(56px, 13vw); }
-  .wk-next-link { padding: 32px var(--pad); gap: 16px; }
-  .wk-next-arrow { font-size: 32px; }
+  .wk-next-link { padding: 48px var(--pad); }
   .wk-article { margin-top: 96px; }
   .wk-chapters { gap: 120px; }
   .wk-chapter > * + * { margin-top: 32px; }
