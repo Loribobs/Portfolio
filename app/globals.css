@@ -40,6 +40,9 @@ h1, h2, h3, h4 { font-weight: inherit; }
   font: 400 14px/16px var(--mono);
   white-space: nowrap;
 }
+button.btn { border: 0; cursor: pointer; }
+.copy-label { display: grid; justify-items: center; }
+.copy-label > span { grid-area: 1 / 1; }
 
 .mono-label { font: 400 14px/16px var(--mono); color: var(--cream); }
 

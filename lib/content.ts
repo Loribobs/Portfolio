@@ -1,5 +1,7 @@
 // All site copy lives here, so text edits never touch layout code.
 
+export const email = "jolubomehin@gmail.com";
+
 export const nav = {
   logo: "LOROMI",
   links: [
@@ -7,7 +9,6 @@ export const nav = {
     { label: "ABOUT", href: "/#about" },
     { label: "RESUME", href: "#" }, // TODO: link to résumé PDF
   ],
-  cta: { label: "LET'S CHAT", href: "#contact" },
 };
 
 export const hero = ["Digital Experiences", "Designed for", "People & Businesses"];
@@ -132,13 +133,12 @@ export const roles = [
 
 export const contact = {
   heading: "LET'S CHAT",
-  button: { label: "EMAIL ME", href: "#" }, // TODO: mailto:
   left: [
     { label: "LINKEDIN", href: "#" },
     { label: "TWITTER", href: "#" },
   ],
   right: [
-    { label: "JOLUBOMEHIN@GMAIL.COM", href: "#" },
+    { label: "JOLUBOMEHIN@GMAIL.COM", href: "mailto:jolubomehin@gmail.com" },
     { label: "BEHANCE", href: "#" },
     { label: "DRIBBBLE", href: "#" },
   ],

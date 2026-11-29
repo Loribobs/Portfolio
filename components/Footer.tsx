@@ -1,4 +1,5 @@
 import MailIcon from "./MailIcon";
+import CopyEmail from "./CopyEmail";
 import { contact } from "@/lib/content";
 
 /** "Let's chat" footer, shared by every page */
@@ -10,9 +11,7 @@ export default function Footer() {
       <h2 className="footer-title" data-split>
         {contact.heading}
       </h2>
-      <a className="btn" href={contact.button.href} data-reveal style={{ "--d": "0.3s" } as React.CSSProperties}>
-        {contact.button.label}
-      </a>
+      <CopyEmail data-reveal style={{ "--d": "0.3s" } as React.CSSProperties} />
     </div>
     <nav className="footer-nav" aria-label="Contact" data-reveal>
       <div className="footer-track">

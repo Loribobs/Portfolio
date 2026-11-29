@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { nav } from "@/lib/content";
+import CopyEmail from "./CopyEmail";
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
@@ -31,9 +32,7 @@ export default function Nav() {
           ))}
         </nav>
 
-        <a className="btn nav-cta" href={nav.cta.href}>
-          {nav.cta.label}
-        </a>
+        <CopyEmail className="nav-cta" />
 
         <button
           className="menu-btn"
@@ -55,9 +54,7 @@ export default function Nav() {
             </a>
           ))}
         </nav>
-        <a className="btn menu-cta" href={nav.cta.href} onClick={close}>
-          {nav.cta.label}
-        </a>
+        <CopyEmail className="menu-cta" />
       </div>
     </header>
   );
