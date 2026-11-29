@@ -698,7 +698,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 }
 .wk-cta-title { margin-top: 24px; font: 900 90px/96px var(--sans); text-transform: uppercase; color: var(--white); }
 .wk-cta-text { margin-top: 24px; max-width: 640px; font: 400 20px/30px var(--body); color: var(--cream); }
-.wk-cta-btn { margin-top: 40px; height: 56px; padding: 0 32px; gap: 12px; text-transform: uppercase; }
+.wk-cta-btn { margin-top: 40px; gap: 10px; text-transform: uppercase; }
 .wk-cta-btn span { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
 .wk-cta-btn:hover span { transform: translateX(4px); }
 
@@ -830,7 +830,6 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
   .wk-cta { margin-top: 160px; padding-top: 80px; padding-bottom: 80px; }
   .wk-cta-title { font-size: 38px; line-height: 40px; }
   .wk-cta-text { font-size: 16px; line-height: 24px; }
-  .wk-cta-btn { height: 48px; padding: 0 24px; }
   .wk-next { margin-top: 120px; }
   .wk-next-title { font-size: 48px; }
   .wk-next-link .wk-media { margin-top: 24px; }

@@ -89,9 +89,6 @@ export default async function ShowcasePage({ params }: Params) {
             <h2 className="wk-cta-title" data-split>
               Want the whole story?
             </h2>
-            <p className="wk-cta-text" data-reveal>
-              {c.full.standfirst}
-            </p>
             <Link href={`/work/${c.slug}/case-study`} className="btn wk-cta-btn" data-reveal>
               Read the full case study <span aria-hidden="true">→</span>
             </Link>
