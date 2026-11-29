@@ -174,27 +174,20 @@ export const fora: CaseStudy = {
       },
       {
         id: "research",
-        title: "Looking at what clients already used",
+        title: "Research & competitive analysis",
         blocks: [
           {
             type: "text",
             paragraphs: [
-              "Our clients weren't comparing Kudy with other fund managers. They were comparing it with the apps on their phones. PiggyVest and Cowrywise had already shown people in Nigeria that investing could happen in an app, so I started by looking closely at how they handled the basics and where our own process fell short.",
-              "Three problems kept coming up when I compared the two:",
+              "I conducted a competitive analysis of investment platforms offering similar services, looking specifically at PiggyVest and Cowrywise. I analysed how they structure their investment products, communicate fund information, and enable users to manage their investments through their apps. This helped me identify opportunities to improve Kudy’s experience and address three key challenges:",
             ],
           },
           {
             type: "points",
             items: [
-              { title: "Fund information was unclear", body: "Clients couldn't find enough about a fund to decide on their own, so they asked their account manager." },
-              { title: "Moving money needed a person", body: "Every deposit and withdrawal went through an account manager, even routine ones." },
-              { title: "Replies were slow", body: "Anything that needed an answer sat in someone's inbox until they got to it." },
-            ],
-          },
-          {
-            type: "text",
-            paragraphs: [
-              "Looking at them side by side, I realised they were really one problem. Clients couldn't do anything without asking someone first, and that's what we had to fix.",
+              { title: "Limited fund information", body: "Clients had limited visibility into how funds worked and the details of each investment. This lack of information made it harder to understand their options and make informed investment decisions." },
+              { title: "Friction around deposits and withdrawals", body: "Clients often had to go through an account manager to deposit or withdraw funds. This added unnecessary steps and made simple transactions dependent on another person." },
+              { title: "Limited self-service", body: "As Kudy grew, relying on account managers for routine actions became difficult to scale. A self-service dashboard was needed to give clients more control over their accounts, reduce response times, and allow them to complete everyday investment tasks independently." },
             ],
           },
         ],
