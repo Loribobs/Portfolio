@@ -2,16 +2,16 @@ import type { CaseStudy, Media } from "./types";
 
 // Clips are cut from the team's demo video; figures come from the final report.
 const dir = "/work/an-urban-rose";
-const WHITE = "#FFFFFF";
+const VIDEO_BG = "#141414";
 
-/** Silent phone clip from the demo (800 x 1000 crop), centred on white */
+/** Silent phone clip from the demo (832 x 1040 crop), backdrop recoloured to #141414 */
 const clip = (name: string, label: string, ratio = 1): Media => ({
   src: `${dir}/${name}.mp4`,
   poster: `${dir}/posters/${name}.jpg`,
   ratio,
   videoRatio: 832 / 1040,
   fit: "contain",
-  bg: WHITE,
+  bg: VIDEO_BG,
   label,
 });
 
