@@ -640,7 +640,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 }
 .wk-title {
   margin-top: 24px;
-  font: 900 180px/0.88 var(--sans);
+  font: 900 100px/0.88 var(--sans);
   text-transform: uppercase;
   color: var(--white);
 }
@@ -813,7 +813,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 
 /* ---------- Tablet ---------- */
 @media (max-width: 1439px) {
-  .wk-title { font-size: 140px; }
+  .wk-title { font-size: 80px; }
   .wk-title-sm { font-size: 69px; line-height: 72px; }
   .wk-summary { font-size: 24px; line-height: 32px; }
   .wk-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -835,7 +835,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
   .wk-hero { padding-top: 100px; }
   .wk-tags { font-size: 12px; }
   .wk-back + .wk-tags { margin-top: 32px; }
-  .wk-title { font-size: min(96px, 19vw); line-height: 0.9; overflow-wrap: anywhere; }
+  .wk-title { font-size: min(56px, 14vw); line-height: 0.9; overflow-wrap: anywhere; }
   .wk-title-sm { font-size: 38px; line-height: 40px; }
   .wk-summary { margin-top: 24px; font-size: 20px; line-height: 28px; }
   .wk-facts { margin-top: 48px; gap: 24px 16px; }
