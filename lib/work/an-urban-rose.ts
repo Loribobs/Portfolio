@@ -33,6 +33,11 @@ export const anUrbanRose: CaseStudy = {
   facts: [
     { label: "Role", value: "UI Designer" },
     { label: "Team", value: "1 PM, 3 researchers, 1 UX designer" },
+    {
+      label: "Prototype / Live website",
+      value: "Prototype",
+      href: "https://www.figma.com/proto/6tPmTEkyHCqin2hxBVhZSG/Urban-Rose-v2?node-id=291-8788&viewport=98%2C45%2C0.13&t=STPoUh0aLvjv8NXj-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=291%3A8788&page-id=291%3A7190",
+    },
     { label: "Year", value: "2025 – 2026" },
   ],
   hero: {
