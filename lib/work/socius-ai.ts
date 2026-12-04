@@ -37,7 +37,7 @@ export const sociusAi: CaseStudy = {
     poster: "/videos/posters/socius-ai.jpg",
     ratio: 1580 / 1080,
     label: "Socius home screen",
-    bg: "#03798A",
+    bg: "#141414",
   },
   short: {
     product:

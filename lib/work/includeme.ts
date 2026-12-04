@@ -34,7 +34,7 @@ export const includeme: CaseStudy = {
     ratio: 16 / 9,
     videoRatio: 930 / 1080,
     fit: "contain",
-    bg: PURPLE,
+    bg: "#141414",
     label: "IncludeMe app",
   },
   short: {

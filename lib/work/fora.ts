@@ -47,7 +47,7 @@ export const fora: CaseStudy = {
     poster: "/videos/posters/fora.jpg",
     ratio: 2202 / 1440,
     label: "Fora dashboard",
-    bg: "#1E1E21",
+    bg: "#141414",
   },
   short: {
     product:

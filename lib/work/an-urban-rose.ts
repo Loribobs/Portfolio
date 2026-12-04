@@ -44,7 +44,7 @@ export const anUrbanRose: CaseStudy = {
     ratio: 16 / 9,
     videoRatio: 966 / 1080,
     fit: "contain",
-    bg: "#EFF1F5",
+    bg: "#141414",
     label: "Scanning the QR code on an An Urban Rose hang tag",
   },
   short: {
