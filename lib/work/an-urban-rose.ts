@@ -94,7 +94,7 @@ export const anUrbanRose: CaseStudy = {
     {
       type: "statement",
       label: "The story",
-      text: "Where the cotton comes from, how it's made and who it supports, told mostly in pictures.",
+      text: "I used a visual storytelling approach to show shoppers where the cotton comes from, how the T-shirts are made, and the communities behind the production process. This made the brand's sustainability story easier to understand through imagery rather than lengthy explanations.",
     },
     {
       type: "grid",
