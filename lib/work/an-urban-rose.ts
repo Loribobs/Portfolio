@@ -237,8 +237,9 @@ export const anUrbanRose: CaseStudy = {
           {
             type: "text",
             paragraphs: [
-              "Once we'd settled the direction, I designed the high-fidelity interface. The brief asked for something more urban than the usual eco look, so I kept the UI quiet and let the photography and brand carry it. Over the sprint the screens went from text-heavy to mostly images and icons with short lines of copy, because people at a pop-up aren't going to read paragraphs.",
-              "The flow goes from the QR code on the tag, to the try-on, the AI photos, the price comparison and then the product story. At the pop-up, the story also plays in AR on the display table.",
+              "Once we had validated the direction, we moved on to designing the high-fidelity interface. The brief called for a visual identity that felt more urban than the conventional eco-friendly aesthetic. We kept the interface deliberately minimal, allowing the brand identity and product photography to take centre stage.",
+              "As the design evolved, we moved away from text-heavy screens towards a more visual approach, using photography, icons, and concise copy to communicate key information. This was an important consideration for the pop-up environment, where shoppers make quick decisions and are unlikely to stop and read lengthy explanations.",
+              "Together, we shaped the experience around a simple journey, starting with a QR code on the product hang tag and moving through the virtual try-on, AI-generated photos, price comparison, and product story. We also extended the experience beyond the mobile screen, using augmented reality on the pop-up display table to bring the brand's story to life.",
             ],
           },
           {
