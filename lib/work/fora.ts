@@ -306,11 +306,11 @@ export const fora: CaseStudy = {
         title: "Looking back",
         blocks: [
           {
-            type: "text",
-            paragraphs: [
-              "Kudy's clients are mostly high-net-worth individuals and corporate clients, and a lot of them are older and don't spend their day in apps. Early on I leaned on patterns from consumer fintech that assume a younger, app-native user. I had to pull back from some of that and make things more explicit than I would for a typical consumer app.",
-              "Building the design system from scratch was one of the most useful things I did on the project. Every feature after it was quicker to design and easier for the team to build, and I'd start one earlier next time.",
-              "It also changed how I think about financial products in general. People are trusting you with their money, so I found myself asking of every screen whether it made the product feel more trustworthy or less.",
+            type: "points",
+            items: [
+              { title: "Understand your users early", body: "Defining who you're designing for is one of the most important decisions to make early in a project. A clear understanding of your users, their needs, and expectations helps guide product decisions and keeps the team aligned throughout the design process." },
+              { title: "Balance operational needs with user experience", body: "Moving existing operational processes into a self-service dashboard required close collaboration with the operations team. The challenge was to understand how they worked, identify what could be digitised, and find the right balance between operational requirements and a seamless client experience." },
+              { title: "Trust is fundamental to financial products", body: "Financial products are built on trust. Every interaction, from onboarding to viewing portfolio performance, needs to communicate clarity, reliability, and transparency. Users should feel confident not only in the information presented but also in the actions they take on the platform." },
             ],
           },
         ],
