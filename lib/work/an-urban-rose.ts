@@ -84,7 +84,7 @@ export const anUrbanRose: CaseStudy = {
     {
       type: "statement",
       label: "Why £18?",
-      text: "Price was the biggest objection in our research, so we put the tee next to a typical £8 high-street one and compared them.",
+      text: "Price was the biggest barrier identified during research. To address this, I designed a side-by-side comparison showing the £18 An Urban Rose T-shirt alongside a typical £8 high-street alternative, helping shoppers understand the differences in quality, materials, and value behind the price.",
     },
     {
       type: "media",
