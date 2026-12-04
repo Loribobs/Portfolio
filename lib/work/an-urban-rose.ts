@@ -131,14 +131,14 @@ export const anUrbanRose: CaseStudy = {
     chapters: [
       {
         id: "brief",
-        title: "The £8 T-shirt problem",
+        title: "The Problem",
         blocks: [
           {
             type: "text",
             paragraphs: [
-              "An Urban Rose makes organic cotton tees and sells most of them at pop-up events. When we interviewed Marion, the founder, she told us how those sales usually happen. Visitors, roughly 25 to 50, decide quickly, based on the colours, how soft the fabric feels and how she talks about where it comes from.",
-              "That works when Marion is there to tell the story. Our job was the gap between people saying they care about sustainable fashion and actually buying it. Plenty of people say they'd pay more for organic, then pick the £8 high-street tee over the £18 one. There's a name for it in the research, the value-action gap, and we saw it all over our interviews.",
-              "This was a group project for the Digital Studio Practice module of my MSc at Kingston. The brief asked for a digital experience built on radical transparency, a look that felt urban rather than the usual beige eco style, and giving people more say over what happens to the product over its life.",
+              "An Urban Rose is a sustainable fashion brand specialising in organic cotton T-shirts, with most of its sales taking place at pop-up events. When we interviewed the founder, they explained how customers typically make purchasing decisions. Visitors, mostly aged 25–50, often decide quickly, influenced by the colours, the feel of the fabric, and the founder's ability to tell the story behind how each product is made.",
+              "That personal interaction works when the founder is there to tell the story. But what happens when they aren't? Our challenge was to bridge the gap between consumers expressing an interest in sustainable fashion and actually choosing to buy it. Our research revealed a recurring value-action gap: people said they were willing to pay more for organic clothing, yet often chose an £8 high-street T-shirt over An Urban Rose's £18 alternative.",
+              "This was a group project for the Digital Studio Practice module of my MSc at Kingston University. The brief challenged us to create a digital experience built around radical transparency, with a visual identity that felt urban rather than following conventional eco-friendly aesthetics. We also explored ways to give customers a greater role in the lifecycle of their products, from purchase through to what happens when they are no longer needed.",
             ],
           },
           {
