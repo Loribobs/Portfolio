@@ -22,8 +22,6 @@ const figure = (name: string, ratio: number, label: string): Media => ({
   bg: "#E6E6E6",
 });
 
-const slot = (label: string, ratio = 16 / 10): Media => ({ label, ratio, bg: "#1E1E21" });
-
 export const anUrbanRose: CaseStudy = {
   slug: "an-urban-rose",
   tags: ["Sustainable fashion", "AI & AR", "Mobile web", "2025 – 2026"],
@@ -327,25 +325,6 @@ export const anUrbanRose: CaseStudy = {
             type: "media",
             media: figure("key-states", 1686 / 774, "Key interface states"),
             caption: "Key screens: browsing colours in AR, the AI try-on with the comparison, and the story.",
-          },
-        ],
-      },
-      {
-        id: "system",
-        title: "Making it buildable",
-        blocks: [
-          {
-            type: "text",
-            paragraphs: [
-              "To keep the screens consistent and give a developer something to work from, I set up Figma tokens for colour, typography, grids and component properties. I also wrote a design spec with exact measurements, spacing rules and every state each component can be in.",
-            ],
-          },
-          {
-            type: "grid",
-            items: [
-              { media: slot("Design system: colour and type tokens (Figma)", 4 / 3) },
-              { media: slot("Design system: components and states", 4 / 3) },
-            ],
           },
         ],
       },
