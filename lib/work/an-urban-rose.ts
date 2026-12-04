@@ -211,9 +211,10 @@ export const anUrbanRose: CaseStudy = {
           {
             type: "text",
             paragraphs: [
-              "Our first idea was a straightforward AR try-on. I designed the mid-fidelity camera view: a virtual tee over the front camera, a switch between tees and tote bags, and pickers for size and colour.",
-              "Before we spent time on high fidelity, three of us tested it on ourselves, and two problems showed up straight away. To see the whole tee you had to hold your phone at arm's length, and even then the camera sat at chest height. And nobody saw why you'd want to try on a tote bag. You can see what a bag looks like without AR.",
-              "When we tried a mirror-style view instead, everyone rated it 4 or 5 out of 5 for feeling natural. So we moved to a mix: AR for flicking through colours, then AI to generate photos of you wearing the tee. The tote bag was dropped.",
+              "Our initial concept was a straightforward AR try-on experience. I designed the mid-fidelity camera interface, which overlaid a virtual T-shirt on the user's front camera, with options to switch between T-shirts and tote bags and select different sizes and colours.",
+              "Before investing in high-fidelity designs, three of us tested the concept ourselves. Two usability issues became immediately apparent. First, users had to hold their phones at arm's length to see the full T-shirt, while the camera angle remained awkwardly positioned around chest height. Second, the tote bag try-on offered little value. Unlike clothing, shoppers could easily assess a bag's appearance without needing an augmented reality experience.",
+              "We explored a mirror-style interaction as an alternative, and all participants rated it 4 or 5 out of 5 for feeling natural.",
+              "This feedback changed our approach. Rather than continuing with the original AR concept, we combined two technologies: AR allowed users to browse and switch between T-shirt colours, while AI generated images of them wearing their selected T-shirt. We also removed the tote bag feature, keeping the experience focused on the problem we were trying to solve.",
             ],
           },
           {
