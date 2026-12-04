@@ -178,26 +178,28 @@ export const anUrbanRose: CaseStudy = {
       },
       {
         id: "bets",
-        title: "What we bet on",
+        title: "Our Approach",
         blocks: [
           {
             type: "text",
             paragraphs: [
-              "We worked in a Lean UX way, so each barrier became a hypothesis we could test with as little as possible. Three of them made it into the prototype:",
+              "We followed a Lean UX approach, turning the barriers identified during research into testable hypotheses. Rather than trying to solve everything at once, we focused on small, targeted features that could validate our assumptions through prototyping and usability testing.",
+              "Three hypotheses made it into the prototype:",
             ],
           },
           {
             type: "points",
             items: [
-              { title: "Seeing it on yourself will help with fit", body: "If people can see the tee on themselves, they'll feel more confident buying it. We wanted at least 4 out of 5 for finding the try-on and feeling confident using it." },
-              { title: "Showing the supply chain will build trust", body: "If we show the sourcing, wages and certifications visually, the claims will feel real rather than like greenwashing." },
-              { title: "A comparison will explain the price", body: "If people see the tee next to fast fashion on cost per wear, lifespan and impact, they'll understand the price on their own." },
+              { title: "Virtual try-on would improve purchase confidence", body: "If shoppers could see how a T-shirt looked on them before buying, they would feel more confident about its fit and appearance. We set a target of at least 4 out of 5 for ease of discovering and confidence in using the try-on feature." },
+              { title: "Supply chain transparency would build trust", body: "If we presented information about sourcing, production, wages, and certifications through visual storytelling, shoppers would find the sustainability claims more credible and be less likely to perceive them as greenwashing." },
+              { title: "Product comparisons would communicate value", body: "If shoppers could compare An Urban Rose's T-shirts with conventional high-street alternatives across cost per wear, product lifespan, and environmental impact, they would better understand the reasoning behind the higher price." },
             ],
           },
           {
             type: "text",
+            heading: "A fourth hypothesis: Customer testimonials",
             paragraphs: [
-              "We had a fourth one, that customer testimonials would make people more confident, but we ran out of time to build it into the prototype we tested.",
+              "We also explored using customer testimonials to build confidence through social proof. However, due to time constraints, we couldn't include this feature in the prototype we tested.",
             ],
           },
         ],
