@@ -293,12 +293,6 @@ export const fora: CaseStudy = {
             ],
           },
           {
-            type: "text",
-            paragraphs: [
-              "With onboarding and investing working without help, we had room to add more. We built a referral rewards programme and Kudy Kredit, which lets clients take out a loan backed by their own investment portfolio. Kudy Kredit also gave the business a new source of revenue.",
-            ],
-          },
-          {
             type: "grid",
             items: [
               { media: shot("kudy-kredit", "Requesting a Kudy Kredit loan"), caption: "Kudy Kredit" },
