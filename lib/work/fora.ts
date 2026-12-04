@@ -272,8 +272,7 @@ export const fora: CaseStudy = {
           {
             type: "text",
             paragraphs: [
-              "As Fora grew across web and mobile, keeping track of every component by hand got messy quickly. I built a design system from scratch using atomic design: grids, side navigation, colour, type, segmented controls, cards and so on, each defined once and reused.",
-              "It made my own work faster, but the bigger win was for the engineers. They were building from the same parts I was designing with, so there was less back and forth about spacing and states.",
+              "I developed a design system using the Atomic Design methodology, establishing a reusable library of components, from foundational elements such as typography and colour styles to more complex UI patterns. This created a consistent visual language across Fora’s web and mobile applications, while making it easier for the team to build, maintain, and scale the product as new features were introduced.",
             ],
           },
           { type: "media", media: { src: "/work/fora/design-system.jpg", label: "Fora design system: typography, buttons and segmented control", ratio: 2400 / 1707, bg: "#FFFFFF" }, caption: "Typography, buttons, and segmented control." },
