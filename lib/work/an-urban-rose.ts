@@ -46,11 +46,11 @@ export const anUrbanRose: CaseStudy = {
   },
   short: {
     product:
-      "An Urban Rose makes organic cotton tees and sells most of them at pop-up events. We designed a mobile web experience that opens when a shopper scans the QR code on the hang tag, with no app to download.",
+      "An Urban Rose is a sustainable fashion brand specialising in organic cotton T-shirts, with most of its sales taking place at pop-up events. We designed a mobile-first web experience that shoppers can access by scanning a QR code on the product's hang tag, making it easier to explore the brand and engage with its products.",
     problem:
-      "Lots of people say they care about sustainable fashion and then buy the £8 tee anyway. At a pop-up they decide quickly, can't try anything on, and have heard so many green claims that they've stopped believing them. We needed to get them past that without lecturing them.",
+      "Many shoppers are interested in sustainable fashion, but price and convenience often influence their purchasing decisions. At pop-up events, these decisions happen quickly. Customers can't try products on, have limited time to explore, and are increasingly sceptical of sustainability claims. The challenge was to communicate the value of An Urban Rose's products in a way that felt authentic and engaging, helping shoppers make more informed choices without overwhelming them with information.",
     outcome:
-      "The prototype scored 81.5 on the System Usability Scale in moderated testing, which is a grade A. People found the try-on easily, said the claims felt believable, and several explained the £18 price back to us without being asked.",
+      "The prototype achieved a System Usability Scale (SUS) score of 81.5, equivalent to an A grade, during moderated usability testing. Participants easily discovered the virtual try-on feature and found the sustainability claims credible. Several also independently explained the value behind the £18 price point, showing that the experience helped communicate the product's worth without requiring additional explanation.",
   },
   stats: [
     { value: "81.5", label: "System Usability Scale score (grade A)" },
