@@ -72,7 +72,7 @@ export const anUrbanRose: CaseStudy = {
     {
       type: "statement",
       label: "Try it on",
-      text: "Fit was the first thing people worried about. You pick a colour, take a photo, and AI shows you wearing the tee.",
+      text: "Fit was one of the first concerns shoppers had when buying without trying the product on. I designed an AI-powered virtual try-on experience that lets customers select a T-shirt colour, take a photo, and preview how it looks on them before making a purchase.",
     },
     {
       type: "grid",
