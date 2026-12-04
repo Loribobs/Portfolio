@@ -248,8 +248,9 @@ export const fora: CaseStudy = {
           {
             type: "text",
             paragraphs: [
-              "Before anyone can invest, regulators require identity documents and personal details. That step used to go through an account manager as well, with documents sent back and forth by email.",
-              "I designed an upload flow inside the app, so new clients can get through KYC on their own and go straight to investing. It also took a lot of repetitive work off the support team.",
+              "Before clients can invest, they must complete regulatory KYC (Know Your Customer) checks and provide the necessary identity and compliance documents. These requirements vary across the regions in which Kudy operates. Previously, clients submitted their documents by email, leaving the operations team to review and process them manually.",
+              "I designed a more structured digital onboarding experience that brought document submission and identity verification directly into the platform. Since onboarding is a client's first interaction with Fora, it was important to make the process straightforward while meeting Kudy's regulatory obligations.",
+              "Beyond document collection, the system was designed to support compliance monitoring by maintaining client records, identifying politically exposed persons (PEPs), and helping flag suspicious activity and potential fraud patterns. This gave Kudy a more scalable approach to client verification, risk monitoring, and regulatory compliance.",
             ],
           },
           {
