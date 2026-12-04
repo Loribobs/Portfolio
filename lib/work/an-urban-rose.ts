@@ -32,9 +32,8 @@ export const anUrbanRose: CaseStudy = {
     "A small organic T-shirt brand sells mostly at pop-up events. We designed what happens when a shopper scans the tag: they try the tee on with AI, see why it costs £18, and find out where the cotton came from.",
   facts: [
     { label: "Role", value: "UI Designer" },
-    { label: "Team", value: "6: PM, 3 researchers, UX designer, UI designer" },
-    { label: "Timeline", value: "12 weeks, Oct 2025 – Jan 2026" },
-    { label: "Context", value: "MSc UX Design, Kingston University, for a real brand" },
+    { label: "Team", value: "1 PM, 3 researchers, 1 UX designer" },
+    { label: "Year", value: "2025 – 2026" },
   ],
   hero: {
     src: "/videos/an-urban-rose.mp4",
