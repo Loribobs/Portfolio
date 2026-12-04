@@ -270,7 +270,21 @@ export const anUrbanRose: CaseStudy = {
           {
             type: "text",
             paragraphs: [
-              "In January we ran six moderated usability tests over Teams, about 30 minutes each. People talked us through three tasks: try the tee on, work out why it costs £18 rather than £8, and decide whether it's worth it. Then they filled in a questionnaire.",
+              "We conducted six moderated usability sessions remotely via Microsoft Teams, each lasting approximately 30 minutes. Participants were asked to complete three key tasks while talking us through their thought processes:",
+            ],
+          },
+          {
+            type: "points",
+            items: [
+              { title: "Try it on", body: "Find and use the virtual try-on feature to see how the T-shirt looks on them." },
+              { title: "Understand the price", body: "Explore why the An Urban Rose T-shirt costs £18 compared to an £8 high-street alternative." },
+              { title: "Evaluate the value", body: "Decide whether the product was worth the higher price based on the information presented." },
+            ],
+          },
+          {
+            type: "text",
+            paragraphs: [
+              "After completing the tasks, participants filled in a questionnaire to share their feedback and evaluate the overall experience. This helped us assess usability, clarity, and whether the design addressed the barriers identified during research.",
             ],
           },
           {
