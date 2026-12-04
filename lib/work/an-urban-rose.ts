@@ -305,11 +305,11 @@ export const anUrbanRose: CaseStudy = {
           {
             type: "points",
             items: [
-              { title: "People got stuck in the story", body: "Two of the six couldn't get out of the story carousel and kept tapping a back button that didn't work. We marked it as critical." },
-              { title: "It was slow on older phones", body: "Four people waited 3 to 8 seconds for the AR to load on phones over two years old. One gave up on the try-on." },
-              { title: "The camera icon was misread", body: "One person thought it meant take a photo, not start the try-on." },
-              { title: "Two buttons failed contrast", body: "Our own check found two buttons that didn't meet WCAG AA." },
-              { title: "People wanted pounds, not percentages", body: "Two people asked for an actual breakdown, like £2.50 for labour and £3 for materials." },
+              { title: "Users got stuck in the product story", body: "Two of the six participants struggled to exit the story carousel, repeatedly tapping a back button that wasn't working. We classified this as a critical usability issue because it prevented users from navigating the experience." },
+              { title: "AR performance was inconsistent on older devices", body: "Four participants experienced loading delays of between 3 and 8 seconds when accessing AR on phones over two years old. One participant eventually abandoned the try-on altogether." },
+              { title: "The camera icon caused confusion", body: "One participant interpreted the camera icon as an option to take a photograph rather than an entry point to the virtual try-on. This highlighted the need for clearer visual cues and labelling." },
+              { title: "Two buttons failed accessibility checks", body: "Our accessibility review identified two buttons that did not meet WCAG AA colour contrast requirements, making them harder to distinguish and potentially difficult for some users to read." },
+              { title: "Users wanted a clearer price breakdown", body: "Two participants wanted to understand exactly where their money was going. Rather than seeing percentages alone, they wanted a breakdown in actual monetary values, such as £2.50 for labour and £3 for materials." },
             ],
           },
           {
