@@ -106,7 +106,7 @@ export const anUrbanRose: CaseStudy = {
     {
       type: "statement",
       label: "What didn't work",
-      text: "Our first try-on had people holding their phone at arm's length. We tested it early, saw it wasn't going to work, and switched to AI.",
+      text: "Our initial try-on concept required users to hold their phones at arm's length to preview the T-shirt. Early testing revealed that this interaction felt awkward and impractical. Based on this feedback, we moved away from the original approach and introduced an AI-powered virtual try-on, creating a more natural and accessible experience.",
     },
     {
       type: "media",
