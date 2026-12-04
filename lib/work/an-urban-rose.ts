@@ -161,7 +161,7 @@ export const anUrbanRose: CaseStudy = {
           {
             type: "text",
             paragraphs: [
-              "Our researchers ran nine interviews in November as well as the one with Marion. When we coded them, five reasons people don't buy sustainable clothes kept coming up:",
+              "Our research team conducted nine customer interviews in November, alongside an interview with the founder. After reviewing and coding the findings, five recurring barriers to buying sustainable clothing emerged:",
             ],
           },
           {
