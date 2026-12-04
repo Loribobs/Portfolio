@@ -118,18 +118,6 @@ export const anUrbanRose: CaseStudy = {
       media: figure("merged-flow", 1682 / 1046, "Sprint 2 merged AI and AR flow"),
       caption: "Sprint 2: the flow we tested, from scanning the tag to the story.",
     },
-    {
-      type: "statement",
-      label: "Design system",
-      text: "I set up tokens for colour, type and grid, and wrote a spec with every measurement and state so a developer could build it.",
-    },
-    {
-      type: "grid",
-      items: [
-        { media: slot("Design system: colour and type tokens (Figma)", 4 / 3) },
-        { media: slot("Design system: components and states", 4 / 3) },
-      ],
-    },
   ],
   full: {
     title: "Making an £18 T-shirt make sense",
