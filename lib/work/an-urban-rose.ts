@@ -62,7 +62,7 @@ export const anUrbanRose: CaseStudy = {
     {
       type: "statement",
       label: "Scan the tag",
-      text: "Everything starts from the QR code on the hang tag. It opens in the phone's browser, because nobody at a pop-up is going to download an app.",
+      text: "The experience begins with a QR code on the product's hang tag, taking shoppers directly to the mobile web experience in their phone's browser. This removes the need to download an app, keeping the journey quick and accessible for customers browsing at pop-up events.",
     },
     {
       type: "media",
