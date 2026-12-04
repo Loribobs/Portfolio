@@ -335,8 +335,9 @@ export const anUrbanRose: CaseStudy = {
           {
             type: "text",
             paragraphs: [
-              "The results were good, but I don't want to oversell them. We tested with six people, all aged 26 to 34 and already interested in sustainable fashion, so it was a small and fairly friendly group. Most of them had newer phones. Our Figma prototype faked the AR with still images, which hid the lag and tracking problems a real build would have. And a Teams call is nothing like standing at a pop-up with the music on and the fabric in your hands.",
-              "If we kept going, I'd test with a wider range of people and phones, build the testimonials we never got to, and properly test the care, repair and recycling features that didn't make it into Sprint 2.",
+              "The results were encouraging, but our testing had limitations. We worked with just six participants, all aged 26–34 and already interested in sustainable fashion. Most also used newer phones, giving us limited insight into how the experience would perform across a wider audience and older devices.",
+              "Our Figma prototype simulated AR using still images, so we couldn't fully assess real-world loading times or tracking accuracy. Remote testing also couldn't replicate the distractions and quick decisions of an actual pop-up environment.",
+              "If we continued the project, I'd prioritise testing with a more diverse audience and range of devices, developing the customer testimonials feature, and exploring the care, repair, and recycling features that were left out of the second sprint.",
               "The thing I'll remember most is Participant 5's question. Showing certifications and real sourcing helped, but people still wanted proof they could check, and real numbers in pounds would have done more than percentages did.",
             ],
           },
