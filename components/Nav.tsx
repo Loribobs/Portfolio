@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import { nav } from "@/lib/content";
 import CopyEmail from "./CopyEmail";
 
@@ -18,22 +17,22 @@ export default function Nav() {
 
   const close = () => setOpen(false);
 
-  // Logo goes to the homepage; if you're already there it scrolls back to the top
+  // Logo reloads the homepage from the beginning, intro animation included
   const goHome = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; // let new-tab clicks through
+    e.preventDefault();
     close();
-    if (window.location.pathname === "/") {
-      e.preventDefault();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-      if (window.location.hash) history.replaceState(null, "", "/");
-    }
+    try { sessionStorage.setItem("loromi-intro", "1"); } catch {}
+    window.scrollTo(0, 0);
+    window.location.assign("/");
   };
 
   return (
     <header className={`nav ${open ? "is-open" : ""}`}>
       <div className="nav-bar">
-        <Link className="nav-logo" href="/" onClick={goHome}>
+        <a className="nav-logo" href="/" onClick={goHome}>
           {nav.logo}
-        </Link>
+        </a>
 
         <nav className="nav-links" aria-label="Primary">
           {nav.links.map((l) => (

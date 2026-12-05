@@ -19,7 +19,7 @@ export const viewport: Viewport = { themeColor: "#0D0D0D" };
 // home page, arms the intro curtain (only on a fresh visit: not when coming back from
 // another page of the site, or when jumping to a section like /#work). If the app hasn't started the intro within 2.5s
 // (slow connection), it's dropped so nobody stares at a blank curtain.
-const prePaint = `(function(){var d=document.documentElement;d.classList.add('js');try{var r=document.referrer,same=false;try{same=!!r&&new URL(r).origin===location.origin}catch(e){}if(location.pathname==='/'&&!location.hash&&!same&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro');setTimeout(function(){if(!d.classList.contains('intro-run'))d.classList.remove('intro')},2500)}}catch(e){}})();`;
+const prePaint = `(function(){var d=document.documentElement;d.classList.add('js');try{var r=document.referrer,same=false;try{same=!!r&&new URL(r).origin===location.origin}catch(e){}try{if(sessionStorage.getItem('loromi-intro')){same=false;sessionStorage.removeItem('loromi-intro')}}catch(e){}if(location.pathname==='/'&&!location.hash&&!same&&!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro');setTimeout(function(){if(!d.classList.contains('intro-run'))d.classList.remove('intro')},2500)}}catch(e){}})();`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
