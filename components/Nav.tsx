@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { nav } from "@/lib/content";
 import CopyEmail from "./CopyEmail";
 
@@ -17,12 +18,22 @@ export default function Nav() {
 
   const close = () => setOpen(false);
 
+  // Logo goes to the homepage; if you're already there it scrolls back to the top
+  const goHome = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    close();
+    if (window.location.pathname === "/") {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.location.hash) history.replaceState(null, "", "/");
+    }
+  };
+
   return (
     <header className={`nav ${open ? "is-open" : ""}`}>
       <div className="nav-bar">
-        <a className="nav-logo" href="/#top" onClick={close}>
+        <Link className="nav-logo" href="/" onClick={goHome}>
           {nav.logo}
-        </a>
+        </Link>
 
         <nav className="nav-links" aria-label="Primary">
           {nav.links.map((l) => (
