@@ -39,13 +39,12 @@ export const anUrbanRose: CaseStudy = {
     { label: "Year", value: "2025 – 2026" },
   ],
   hero: {
-    src: "/videos/an-urban-rose.mp4",
-    poster: "/videos/posters/an-urban-rose.jpg",
+    src: "/work/an-urban-rose/hero.mp4",
+    poster: "/work/an-urban-rose/posters/hero.jpg",
     ratio: 16 / 9,
-    videoRatio: 966 / 1080,
-    fit: "contain",
+    fit: "cover",
     bg: "#141414",
-    label: "Scanning the QR code on an An Urban Rose hang tag",
+    label: "An Urban Rose try-on and AI photo flow on a phone",
   },
   short: {
     product:
