@@ -43,7 +43,7 @@ export const anUrbanRose: CaseStudy = {
     poster: "/work/an-urban-rose/posters/hero.jpg",
     ratio: 16 / 9,
     fit: "cover",
-    bg: "#141414",
+    bg: "#1A1613",
     label: "An Urban Rose try-on and AI photo flow on a phone",
   },
   short: {
