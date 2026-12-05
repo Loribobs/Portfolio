@@ -23,7 +23,7 @@ const MARBLE_SCALE = 240; // px per marble "cell" (bigger = broader swirls)
 const MARBLE_SPEED = 0.05; // how fast the marble flows
 const VEIN_AMOUNT = 1; // how visible the veins are (0 = none)
 const VEIN_WIDTH = 0.32; // vein thickness (0.24 = thin, 0.6 = very thick)
-const MARBLE_COLORS = ["#FFFFFF", "#E2E6D8", "#FFE6A7"]; // white, warm cream, vein in the primary colour
+const MARBLE_COLORS = ["#A3A3A3", "#E2E6D8", "#FFE6A7"]; // grey base, warm cream, vein in the primary colour
 const PAD = 60; // px of room around the text so warped letters aren't clipped
 const TRAIL_SCALE = 0.25; // trail resolution vs. canvas
 

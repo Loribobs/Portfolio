@@ -135,7 +135,7 @@ button.btn { border: 0; cursor: pointer; }
   gap: 32px;
   font: 900 90px/96px var(--sans);
   text-transform: uppercase;
-  color: var(--white);
+  color: #a3a3a3;
 }
 .hero-line { display: block; }
 /* Fluid effect: the canvas redraws the headline; the real text stays for a11y */
