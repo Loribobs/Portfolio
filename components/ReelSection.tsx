@@ -12,7 +12,7 @@ import { intro } from "@/lib/content";
  *    with an ease-in-out curve, gliding down and to the right.
  * 3. It ends 20% of the screen wide (16:9), right-aligned to the content edge, its
  *    bottom level with the bottom of the intro text, which scrolls up normally.
- * 4. From there both scroll away together and a "Play showreel" label fades in.
+ * 4. From there both scroll away together.
  * Phones get a plain 16:9 card, as on Wokine.
  */
 
@@ -30,7 +30,6 @@ export default function ReelSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const reelRef = useRef<HTMLDivElement>(null);
   const textRef = useRef<HTMLParagraphElement>(null);
-  const playRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     let raf = 0;
@@ -38,15 +37,14 @@ export default function ReelSection() {
     const update = () => {
       raf = 0;
       const section = sectionRef.current, reel = reelRef.current;
-      const text = textRef.current, play = playRef.current;
-      if (!section || !reel || !text || !play) return;
+      const text = textRef.current;
+      if (!section || !reel || !text) return;
 
       const vw = document.documentElement.clientWidth;
       const vh = window.innerHeight;
 
       if (vw < 810) {
         reel.removeAttribute("style");
-        play.classList.remove("is-visible");
         return;
       }
 
@@ -80,7 +78,6 @@ export default function ReelSection() {
       reel.style.width = `${w}px`;
       reel.style.height = `${h}px`;
 
-      play.classList.toggle("is-visible", y >= end - 1);
     };
 
     const onScroll = () => {
@@ -108,14 +105,6 @@ export default function ReelSection() {
         <div className="reel-media">
           <Placeholder label="Showreel" color="#1E1E21" />
         </div>
-        <button className="play-btn" type="button" ref={playRef}>
-          <span>Play showreel</span>
-          <span className="play-icon" aria-hidden="true">
-            <svg viewBox="0 0 50 63" width="10" height="12">
-              <path d="M47.9 27.6c2.8 1.6 2.8 5.6 0 7.2L7.3 58.3C4.5 59.9 1 57.9 1 54.7V7.8C1 4.6 4.5 2.6 7.3 4.2z" fill="currentColor" />
-            </svg>
-          </span>
-        </button>
       </div>
     </section>
   );

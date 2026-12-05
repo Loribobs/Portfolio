@@ -22,7 +22,13 @@ export default function Home() {
       <main id="top">
         <section className="hero wrap">
           <HeroTitle lines={hero} />
-          <p className="hero-role mono-label">{heroRole}</p>
+          <p className="hero-role mono-label" aria-label={heroRole}>
+            {Array.from(heroRole).map((ch, n) => (
+              <span key={n} className="hero-role-char" aria-hidden="true" style={{ "--n": n } as React.CSSProperties}>
+                {ch}
+              </span>
+            ))}
+          </p>
         </section>
 
         <div className="wrap">
