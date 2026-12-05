@@ -138,6 +138,8 @@ button.btn { border: 0; cursor: pointer; }
   color: #a3a3a3;
 }
 .hero-line { display: block; }
+/* small caps line under the headline, lined up with "People & Businesses" */
+.hero-role { margin-top: 32px; text-align: end; text-transform: uppercase; }
 /* Fluid effect: the canvas redraws the headline; the real text stays for a11y */
 .hero-fluid { position: relative; }
 .hero-canvas {
@@ -401,6 +403,7 @@ button.btn { border: 0; cursor: pointer; }
   .hero { padding-top: 200px; }
   .hero-title { font-size: 48px; line-height: 48px; gap: 8px; }
   .hero-line.l2, .hero-line.l3 { text-align: start; }
+  .hero-role { margin-top: 24px; text-align: start; }
 
   /* Reel: plain 16:9 card on phones, like Wokine */
   .reel-section { margin-top: 160px; display: flex; flex-direction: column; }
@@ -559,6 +562,7 @@ html.intro .intro-curtain {
 html.intro .hero-fluid { transform: scale(0.4); }
 html.intro .hero-line { translate: var(--dx, 0px) 0; }
 html.intro .nav,
+html.intro .hero-role,
 html.intro .reel-section { opacity: 0; }
 
 html.intro-run .intro-char { animation: intro-char 0.6s cubic-bezier(0.34, 1.45, 0.64, 1) calc(0.15s + var(--n) * 70ms) both; }
@@ -568,6 +572,7 @@ html.intro-run .intro-inner { animation: intro-wipe-in 0.62s cubic-bezier(0.76, 
 html.intro-run .hero-fluid { animation: intro-grow 1s cubic-bezier(0.83, 0, 0.17, 1) 1.75s both; }
 html.intro-run .hero-line { animation: intro-spread 0.95s cubic-bezier(0.65, 0, 0.35, 1) 2.1s both; }
 html.intro-run .reel-section { animation: intro-pose 0.9s cubic-bezier(0.22, 1, 0.36, 1) 2.6s both; }
+html.intro-run .hero-role { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2.6s both; }
 html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2.7s both; }
 
 @keyframes intro-char { from { transform: translateY(120%); } to { transform: none; } }

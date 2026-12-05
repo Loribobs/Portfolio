@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import MaybeLink from "@/components/MaybeLink";
 import Intro from "@/components/Intro";
 import Reveal from "@/components/Reveal";
-import { hero, projects, about, roles } from "@/lib/content";
+import { hero, heroRole, projects, about, roles } from "@/lib/content";
 import { getCaseStudy } from "@/lib/work";
 
 export default function Home() {
@@ -22,6 +22,7 @@ export default function Home() {
       <main id="top">
         <section className="hero wrap">
           <HeroTitle lines={hero} />
+          <p className="hero-role mono-label">{heroRole}</p>
         </section>
 
         <div className="wrap">

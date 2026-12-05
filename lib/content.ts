@@ -12,6 +12,7 @@ export const nav = {
 };
 
 export const hero = ["Digital Experiences", "Designed for", "People & Businesses"];
+export const heroRole = "Product Designer at Kudy";
 
 export const intro =
   "I'm Loromi - a digital experience designer with experience across Fintech, B2B, SaaS and emerging technology.";
