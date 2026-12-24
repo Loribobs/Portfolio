@@ -14,8 +14,6 @@ import { showcase, type ShowcaseItem } from "@/lib/content";
  * - Reduced motion: no skew or parallax, and it settles faster.
  */
 
-const pad = (n: number) => String(n).padStart(2, "0");
-
 export default function ShowcaseCarousel({ items = showcase }: { items?: ShowcaseItem[] }) {
   const stageRef = useRef<HTMLDivElement>(null);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
@@ -35,10 +33,11 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
     let step = 1; // px per card, measured
     let shown = -1;
 
+    // one step = card width + the 32px gap between cards
     const measure = () => {
       const first = cardRefs.current[0];
-      const w = first?.offsetWidth || 320;
-      step = w * (window.innerWidth < 810 ? 0.92 : 0.86);
+      const gap = parseFloat(getComputedStyle(stage).getPropertyValue("--sc-gap")) || 32;
+      step = (first?.offsetWidth || 304) + gap;
     };
 
     const wrap = (v: number) => ((v % n) + n) % n;
@@ -60,12 +59,11 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
         d = d - Math.round(d / n) * n;
         const a = Math.abs(d);
         const x = d * step;
-        const z = -Math.pow(a, 1.35) * 140;
-        const ry = Math.max(-60, Math.min(60, d * 16)); // outer edges turn away, like a drum
-        const s = 1 - Math.min(a, 3) * 0.04;
+        const z = -Math.pow(a, 1.2) * 40;
+        const ry = Math.max(-30, Math.min(30, d * 5)); // outer cards turn away slightly, like a drum
+        const s = 1;
         card.style.transform = `translate3d(${x}px,0,${z}px) rotateY(${ry}deg) skewX(${skew}deg) scale(${s})`;
-        card.style.opacity = String(Math.max(0, 1 - Math.max(0, a - 2.6) * 0.8));
-        card.style.zIndex = String(100 - Math.round(a * 10));
+                card.style.zIndex = String(100 - Math.round(a * 10));
         card.dataset.side = a < 0.5 ? "center" : "";
         if (inner && !reduce) inner.style.transform = `translate3d(${d * -9}%,0,0) scale(1.22)`;
       }
@@ -184,8 +182,6 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
     };
   }, [n]);
 
-  const current = items[active];
-
   return (
     <div className="sc">
       <div
@@ -204,7 +200,6 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
             data-index={i}
             ref={(el) => { cardRefs.current[i] = el; }}
             aria-hidden={i !== active}
-            style={{ "--h": `${(i * 37) % 360}` } as React.CSSProperties}
           >
             <div className="sc-media">
               <div className="sc-inner" ref={(el) => { innerRefs.current[i] = el; }}>
@@ -214,35 +209,14 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={it.src} alt={it.title} draggable={false} />
                 ) : (
-                  <div className="sc-ph">
-                    <span className="sc-ph-n">{pad(i + 1)}</span>
-                    <span className="sc-ph-l">[ Placeholder — {it.title} ]</span>
-                  </div>
+                  <div className="sc-ph" role="img" aria-label={`Placeholder: ${it.title}`} />
                 )}
               </div>
             </div>
-            <div className="sc-tag">{it.tag}</div>
           </div>
         ))}
       </div>
 
-      <div className="sc-bar wrap">
-        <div className="sc-caption" aria-live="polite">
-          <span className="sc-count">
-            {pad(active + 1)} <span>/ {pad(items.length)}</span>
-          </span>
-          <span className="sc-title" key={active}>{current?.title}</span>
-        </div>
-        <p className="sc-hint mono-label">Drag, swipe or use ← →</p>
-        <div className="sc-nav">
-          <button type="button" className="sc-btn" aria-label="Previous" onClick={() => api.current.go(-1)}>
-            ←
-          </button>
-          <button type="button" className="sc-btn" aria-label="Next" onClick={() => api.current.go(1)}>
-            →
-          </button>
-        </div>
-      </div>
     </div>
   );
 }

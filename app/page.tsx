@@ -37,23 +37,20 @@ export default function Home() {
         </section>
 
         <section className="showcase" id="showcase" aria-labelledby="showcase-title">
-          <div className="sec-head wrap">
-            <p className="mono-label sec-kicker" data-reveal>[ 01 — Motion &amp; UI ]</p>
-            <h2 className="section-title" id="showcase-title" data-split>Interfaces in motion</h2>
-          </div>
+          <h2 className="sr-only" id="showcase-title">UI and motion work</h2>
           <ShowcaseCarousel />
         </section>
 
         <section className="work wrap" id="work">
           <div className="sec-head">
-            <p className="mono-label sec-kicker" data-reveal>[ 02 — Case studies ]</p>
+            <p className="mono-label sec-kicker" data-reveal>[ 01 — Case studies ]</p>
             <h2 className="section-title" data-split>Selected Work</h2>
           </div>
           <WorkStack items={work} />
         </section>
 
         <section className="about wrap" id="about">
-          <p className="mono-label sec-kicker" data-reveal>[ 03 — About ]</p>
+          <p className="mono-label sec-kicker" data-reveal>[ 02 — About ]</p>
           <h2 className="section-title" data-split>About</h2>
           <div className="about-grid">
             <p className="about-highlight" data-split style={{ "--step": "25ms" } as React.CSSProperties}>
