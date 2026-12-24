@@ -6,7 +6,6 @@ export const nav = {
   logo: "LOROMI",
   links: [
     { label: "WORK", href: "/#work" },
-    { label: "PLAYGROUND", href: "/#playground" },
     { label: "ABOUT", href: "/#about" },
     { label: "RESUME", href: "#" }, // TODO: link to résumé PDF
   ],
@@ -41,11 +40,6 @@ export const showcase: ShowcaseItem[] = [
   { title: "Landing page", tag: "Web · Motion" },
 ];
 
-/** UI playground tiles: small live components built in code */
-export const playground = {
-  title: "Playground",
-  lead: "Small things, built to feel good. Every tile here is live — poke at it.",
-};
 
 export type Project = {
   slug: string;

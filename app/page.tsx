@@ -2,12 +2,11 @@ import Nav from "@/components/Nav";
 import HeroTitle from "@/components/HeroTitle";
 import ShowcaseCarousel from "@/components/ShowcaseCarousel";
 import WorkStack from "@/components/WorkStack";
-import Playground from "@/components/Playground";
 import LiveClock from "@/components/LiveClock";
 import Footer from "@/components/Footer";
 import Intro from "@/components/Intro";
 import Reveal from "@/components/Reveal";
-import { hero, heroRole, projects, about, roles, location, playground } from "@/lib/content";
+import { hero, heroRole, projects, about, roles, location } from "@/lib/content";
 import { getCaseStudy } from "@/lib/work";
 
 export default function Home() {
@@ -53,19 +52,8 @@ export default function Home() {
           <WorkStack items={work} />
         </section>
 
-        <section className="playground wrap" id="playground">
-          <div className="sec-head sec-head-split">
-            <div>
-              <p className="mono-label sec-kicker" data-reveal>[ 03 — Playground ]</p>
-              <h2 className="section-title" data-split>{playground.title}</h2>
-            </div>
-            <p className="sec-lead" data-reveal>{playground.lead}</p>
-          </div>
-          <Playground />
-        </section>
-
         <section className="about wrap" id="about">
-          <p className="mono-label sec-kicker" data-reveal>[ 04 — About ]</p>
+          <p className="mono-label sec-kicker" data-reveal>[ 03 — About ]</p>
           <h2 className="section-title" data-split>About</h2>
           <div className="about-grid">
             <p className="about-highlight" data-split style={{ "--step": "25ms" } as React.CSSProperties}>
