@@ -828,12 +828,12 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
 .sec-lead { max-width: 380px; font: 400 18px/26px var(--body); color: var(--cream); }
 
 /* ---------- Motion & UI carousel ---------- */
-/* cards are 304 × 664 with 32px of space around each one */
+/* cards are 304 × 664 with 24px of space around each one */
 .showcase { padding-top: 96px; overflow: hidden; }
 .sc-stage {
   --sc-w: 304px;
   --sc-h: 664px;
-  --sc-gap: 32px;
+  --sc-gap: 24px;
   position: relative;
   height: calc(var(--sc-h) + var(--sc-gap) * 2);
   perspective: 2000px;

@@ -6,7 +6,8 @@ import { showcase, type ShowcaseItem } from "@/lib/content";
 /**
  * Motion & UI showcase: an endless, draggable carousel bent around a shallow arc.
  *
- * - Drag, swipe, trackpad-scroll sideways, use the arrow keys or the buttons.
+ * - It drifts along by itself, slows right down while you hover it, and pauses off screen.
+ * - Drag, swipe, trackpad-scroll sideways or use the arrow keys.
  * - Movement is eased (frame-rate independent) and lets go with momentum, then
  *   settles on the nearest card.
  * - Cards turn and sink back the further they are from the centre; the picture
@@ -32,11 +33,14 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
     let dragging = false, startX = 0, startTarget = 0, lastX = 0, lastT = 0, dragVel = 0, moved = 0;
     let step = 1; // px per card, measured
     let shown = -1;
+    // auto-drift, in cards per second (eased between full speed and hover speed)
+    const AUTO = 0.16, AUTO_HOVER = 0.03;
+    let speed = reduce ? 0 : AUTO, speedTarget = speed, onScreen = true;
 
     // one step = card width + the 32px gap between cards
     const measure = () => {
       const first = cardRefs.current[0];
-      const gap = parseFloat(getComputedStyle(stage).getPropertyValue("--sc-gap")) || 32;
+      const gap = parseFloat(getComputedStyle(stage).getPropertyValue("--sc-gap")) || 24;
       step = (first?.offsetWidth || 304) + gap;
     };
 
@@ -45,6 +49,8 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
     const render = (now: number) => {
       const dt = Math.min(64, now - last) / 1000;
       last = now;
+      speed += (speedTarget - speed) * (1 - Math.exp(-dt * 3));
+      if (!dragging && !reduce && onScreen) target += speed * dt;
       const k = 1 - Math.exp(-dt * (reduce ? 18 : dragging ? 22 : 7));
       const prev = current;
       current += (target - current) * k;
@@ -75,7 +81,8 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
       }
 
       // stop the loop once everything has settled
-      if (!dragging && Math.abs(target - current) < 0.0005) {
+      const drifting = !reduce && onScreen;
+      if (!dragging && !drifting && Math.abs(target - current) < 0.0005) {
         current = target;
         idle++;
         if (idle > 2) { raf = 0; return; }
@@ -157,6 +164,14 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
       if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
     };
 
+    // slow down under the pointer, pause while off screen
+    const onEnter = () => { speedTarget = reduce ? 0 : AUTO_HOVER; };
+    const onLeaveStage = () => { speedTarget = reduce ? 0 : AUTO; };
+    const io = new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; if (onScreen) kick(); });
+    io.observe(stage);
+    stage.addEventListener("pointerenter", onEnter);
+    stage.addEventListener("pointerleave", onLeaveStage);
+
     measure();
     kick();
     const onResize = () => { measure(); kick(); };
@@ -171,6 +186,9 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
     return () => {
       cancelAnimationFrame(raf);
       window.clearTimeout(wheelTimer);
+      io.disconnect();
+      stage.removeEventListener("pointerenter", onEnter);
+      stage.removeEventListener("pointerleave", onLeaveStage);
       stage.removeEventListener("pointerdown", onDown);
       stage.removeEventListener("pointermove", onMove);
       stage.removeEventListener("pointerup", onUp);
