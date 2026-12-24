@@ -10,7 +10,8 @@ import { showcase, type ShowcaseItem } from "@/lib/content";
  * - Drag, swipe, trackpad-scroll sideways or use the arrow keys.
  * - Movement is eased (frame-rate independent) and lets go with momentum, then
  *   settles on the nearest card.
- * - Cards sit in a flat row and simply slide; no tilt, depth, skew or parallax.
+ * - Cards curve gently around a drum (outer cards turn away and sit further back).
+ *   No skew while dragging and no parallax inside the cards.
  * - Reduced motion: no auto-drift, and it settles faster.
  */
 
@@ -60,8 +61,10 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
         d = d - Math.round(d / n) * n;
         const a = Math.abs(d);
         const x = d * step;
-        // flat row: cards just slide sideways, no tilt, depth or skew
-        card.style.transform = `translate3d(${x}px,0,0)`;
+        // gentle drum curve: outer cards turn away and sit a little further back (no skew)
+        const z = -Math.pow(a, 1.2) * 40;
+        const ry = Math.max(-30, Math.min(30, d * 5));
+        card.style.transform = `translate3d(${x}px,0,${z}px) rotateY(${ry}deg)`;
                 card.style.zIndex = String(100 - Math.round(a * 10));
         card.dataset.side = a < 0.5 ? "center" : "";
       }

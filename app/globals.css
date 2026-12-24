@@ -836,6 +836,7 @@ html.intro-run .nav { animation: intro-fade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 2
   --sc-gap: 24px;
   position: relative;
   height: calc(var(--sc-h) + var(--sc-gap) * 2);
+  perspective: 2000px;
   touch-action: pan-y;
   user-select: none;
   -webkit-user-select: none;
