@@ -24,11 +24,18 @@ export const location = { city: "London, UK", timeZone: "Europe/London" };
  * Motion & UI carousel on the homepage.
  * Each item shows a placeholder until `src` is set: a video (.mp4) or an image in /public/showcase/.
  * Add `poster` for videos. `ratio` is width / height of the card (all cards share one height).
+ * `full` shows the whole screen edge to edge (no parallax zoom), for app recordings shaped like the card.
  */
-export type ShowcaseItem = { title: string; tag: string; src?: string; poster?: string; ratio?: number };
+export type ShowcaseItem = { title: string; tag: string; src?: string; poster?: string; ratio?: number; full?: boolean };
 
 export const showcase: ShowcaseItem[] = [
-  { title: "Onboarding flow", tag: "Mobile · Motion" },
+  {
+    title: "Mood check-in and guided breathing",
+    tag: "Mobile · Motion",
+    src: "/showcase/mood-to-breath.mp4",
+    poster: "/showcase/mood-to-breath.jpg",
+    full: true,
+  },
   { title: "Portfolio dashboard", tag: "Web · UI" },
   { title: "Fund details", tag: "Mobile · UI" },
   { title: "Micro-interactions", tag: "Motion" },

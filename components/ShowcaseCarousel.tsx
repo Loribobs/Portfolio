@@ -71,7 +71,7 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
         card.style.transform = `translate3d(${x}px,0,${z}px) rotateY(${ry}deg) skewX(${skew}deg) scale(${s})`;
                 card.style.zIndex = String(100 - Math.round(a * 10));
         card.dataset.side = a < 0.5 ? "center" : "";
-        if (inner && !reduce) inner.style.transform = `translate3d(${d * -9}%,0,0) scale(1.22)`;
+        if (inner && !reduce && !items[i].full) inner.style.transform = `translate3d(${d * -9}%,0,0) scale(1.22)`;
       }
 
       const nearest = wrap(Math.round(current));
@@ -198,7 +198,7 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
       stage.removeEventListener("keydown", onKey);
       window.removeEventListener("resize", onResize);
     };
-  }, [n]);
+  }, [n, items]);
 
   return (
     <div className="sc">
@@ -220,7 +220,7 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
             aria-hidden={i !== active}
           >
             <div className="sc-media">
-              <div className="sc-inner" ref={(el) => { innerRefs.current[i] = el; }}>
+              <div className={it.full ? "sc-inner is-full" : "sc-inner"} ref={(el) => { innerRefs.current[i] = el; }}>
                 {it.src && /\.(mp4|webm)$/i.test(it.src) ? (
                   <video src={it.src} poster={it.poster} muted loop autoPlay playsInline />
                 ) : it.src ? (
