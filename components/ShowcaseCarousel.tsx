@@ -4,21 +4,19 @@ import { useEffect, useRef, useState } from "react";
 import { showcase, type ShowcaseItem } from "@/lib/content";
 
 /**
- * Motion & UI showcase: an endless, draggable carousel bent around a shallow arc.
+ * Motion & UI showcase: an endless, draggable row of cards.
  *
  * - It drifts along by itself, slows right down while you hover it, and pauses off screen.
  * - Drag, swipe, trackpad-scroll sideways or use the arrow keys.
  * - Movement is eased (frame-rate independent) and lets go with momentum, then
  *   settles on the nearest card.
- * - Cards turn and sink back the further they are from the centre; the picture
- *   inside each card drifts the other way (parallax), and fast drags skew them slightly.
- * - Reduced motion: no skew or parallax, and it settles faster.
+ * - Cards sit in a flat row and simply slide; no tilt, depth, skew or parallax.
+ * - Reduced motion: no auto-drift, and it settles faster.
  */
 
 export default function ShowcaseCarousel({ items = showcase }: { items?: ShowcaseItem[] }) {
   const stageRef = useRef<HTMLDivElement>(null);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
-  const innerRefs = useRef<(HTMLDivElement | null)[]>([]);
   const api = useRef<{ go: (step: number) => void; to: (i: number) => void }>({ go: () => {}, to: () => {} });
   const [active, setActive] = useState(0);
   const n = items.length;
@@ -29,7 +27,7 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     // positions are measured in "cards": 1 = one card step
-    let target = 0, current = 0, vel = 0, last = performance.now(), raf = 0, idle = 0;
+    let target = 0, current = 0, last = performance.now(), raf = 0, idle = 0;
     let dragging = false, startX = 0, startTarget = 0, lastX = 0, lastT = 0, dragVel = 0, moved = 0;
     let step = 1; // px per card, measured
     let shown = -1;
@@ -52,26 +50,20 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
       speed += (speedTarget - speed) * (1 - Math.exp(-dt * 3));
       if (!dragging && !reduce && onScreen) target += speed * dt;
       const k = 1 - Math.exp(-dt * (reduce ? 18 : dragging ? 22 : 7));
-      const prev = current;
       current += (target - current) * k;
-      vel = (current - prev) / Math.max(dt, 1 / 240); // cards per second
 
-      const skew = reduce ? 0 : Math.max(-8, Math.min(8, -vel * 2.2));
       for (let i = 0; i < n; i++) {
-        const card = cardRefs.current[i], inner = innerRefs.current[i];
+        const card = cardRefs.current[i];
         if (!card) continue;
         // signed distance from the centre, wrapped so the loop has no seam
         let d = i - current;
         d = d - Math.round(d / n) * n;
         const a = Math.abs(d);
         const x = d * step;
-        const z = -Math.pow(a, 1.2) * 40;
-        const ry = Math.max(-30, Math.min(30, d * 5)); // outer cards turn away slightly, like a drum
-        const s = 1;
-        card.style.transform = `translate3d(${x}px,0,${z}px) rotateY(${ry}deg) skewX(${skew}deg) scale(${s})`;
+        // flat row: cards just slide sideways, no tilt, depth or skew
+        card.style.transform = `translate3d(${x}px,0,0)`;
                 card.style.zIndex = String(100 - Math.round(a * 10));
         card.dataset.side = a < 0.5 ? "center" : "";
-        if (inner && !reduce && !items[i].full) inner.style.transform = `translate3d(${d * -9}%,0,0) scale(1.22)`;
       }
 
       const nearest = wrap(Math.round(current));
@@ -220,7 +212,7 @@ export default function ShowcaseCarousel({ items = showcase }: { items?: Showcas
             aria-hidden={i !== active}
           >
             <div className="sc-media">
-              <div className={it.full ? "sc-inner is-full" : "sc-inner"} ref={(el) => { innerRefs.current[i] = el; }}>
+              <div className={it.full ? "sc-inner is-full" : "sc-inner"}>
                 {it.src && /\.(mp4|webm)$/i.test(it.src) ? (
                   <video src={it.src} poster={it.poster} muted loop autoPlay playsInline />
                 ) : it.src ? (
