@@ -12,11 +12,13 @@ const TRAIL = [20, 16, 14, 12, 10, 9, 8, 7, 6, 5]; // circle sizes, head first (
  * - The head also squashes and stretches in the direction of travel.
  * - It grows over links and buttons.
  * - Over data-cursor="locked" (projects without a page yet) it becomes a padlock;
- *   over data-cursor="next" (the Next project block) a filled circle reading "Next".
+ *   over data-cursor="next" (the Next project block) a filled circle reading "Next";
+ *   over data-cursor="drag" (the showcase carousel) an accent circle reading "Drag".
  * - mix-blend-mode: difference keeps it visible on light and dark areas.
  * - Only on devices with a mouse/trackpad; touch screens keep their normal behaviour.
  */
 export default function Cursor() {
+  const labelRef = useRef<HTMLSpanElement>(null);
   const ringRef = useRef<HTMLDivElement>(null);
   const dotRefs = useRef<(HTMLSpanElement | null)[]>([]);
 
@@ -75,10 +77,13 @@ export default function Cursor() {
       const t = e.target as Element | null;
       const locked = !!t?.closest("[data-cursor='locked']");
       const next = !!t?.closest("[data-cursor='next']");
-      const special = locked || next;
+      const drag = !next && !!t?.closest("[data-cursor='drag']");
+      const special = locked || next || drag;
       hover = !special && !!t?.closest("a, button, [role='button'], input, textarea, select, label");
       ring.classList.toggle("is-locked", locked);
-      ring.classList.toggle("is-next", next);
+      ring.classList.toggle("is-next", next || drag);
+      ring.classList.toggle("is-drag", drag);
+      if (labelRef.current) labelRef.current.textContent = drag ? "Drag" : "Next";
       document.documentElement.classList.toggle("cursor-special", special);
       kick();
     };
@@ -129,7 +134,7 @@ export default function Cursor() {
           <path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
           <circle cx="12" cy="16" r="1.4" fill="currentColor" />
         </svg>
-        <span className="cursor-next">Next</span>
+        <span className="cursor-next" ref={labelRef}>Next</span>
       </div>
     </>
   );

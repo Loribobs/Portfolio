@@ -1,19 +1,20 @@
 import Nav from "@/components/Nav";
 import HeroTitle from "@/components/HeroTitle";
-import ReelSection from "@/components/ReelSection";
-import Placeholder from "@/components/Placeholder";
-import Video from "@/components/Video";
-import FluidMedia from "@/components/FluidMedia";
+import ShowcaseCarousel from "@/components/ShowcaseCarousel";
+import WorkStack from "@/components/WorkStack";
+import Playground from "@/components/Playground";
+import LiveClock from "@/components/LiveClock";
 import Footer from "@/components/Footer";
-import MaybeLink from "@/components/MaybeLink";
 import Intro from "@/components/Intro";
 import Reveal from "@/components/Reveal";
-import { hero, heroRole, projects, about, roles } from "@/lib/content";
+import { hero, heroRole, projects, about, roles, location, playground } from "@/lib/content";
 import { getCaseStudy } from "@/lib/work";
 
 export default function Home() {
-  // Projects are laid out in rows of two (matches the live grid's spacing)
-  const rows = [projects.slice(0, 2), projects.slice(2, 4), projects.slice(4, 6)];
+  // Only projects with a written case study are shown
+  const work = projects
+    .filter((p) => getCaseStudy(p.slug))
+    .map((p) => ({ ...p, tags: getCaseStudy(p.slug)!.tags.slice(0, 3) }));
 
   return (
     <>
@@ -22,62 +23,49 @@ export default function Home() {
       <main id="top">
         <section className="hero wrap">
           <HeroTitle lines={hero} />
-          <p className="hero-role mono-label" aria-label={heroRole}>
-            {Array.from(heroRole).map((ch, n) => (
-              <span key={n} className="hero-role-char" aria-hidden="true" style={{ "--n": n } as React.CSSProperties}>
-                {ch}
-              </span>
-            ))}
-          </p>
-        </section>
-
-        <div className="wrap">
-          <ReelSection />
-        </div>
-
-        <section className="work wrap" id="work">
-          <h2 className="section-title" data-split>Selected Work</h2>
-          <div className="work-rows">
-            {rows.map((row, r) => (
-              <div className="work-row" key={r}>
-                {row.map((p, i) => (
-                  <article
-                    className="card"
-                    key={p.slug}
-                    data-reveal
-                    data-cursor={getCaseStudy(p.slug) ? undefined : "locked"}
-                    style={{ "--d": `${i * 0.12}s` } as React.CSSProperties}
-                  >
-                    <MaybeLink href={getCaseStudy(p.slug) ? `/work/${p.slug}` : undefined} className="card-link">
-                    <FluidMedia
-                      className="card-media"
-                      style={{ "--m-ratio": p.mobileRatio, background: p.color } as React.CSSProperties}
-                    >
-                      {p.video ? (
-                        <Video
-                          src={p.video}
-                          poster={`/videos/posters/${p.slug}.jpg`}
-                          label={p.title}
-                          fit={p.fit}
-                          ratio={p.mobileRatio}
-                        />
-                      ) : (
-                        <Placeholder label={p.title} color={p.color} light={p.light} />
-                      )}
-                    </FluidMedia>
-                    <div className="card-text">
-                      <h3 className="card-title">{p.title}</h3>
-                      <p className="card-desc">{p.description}</p>
-                    </div>
-                    </MaybeLink>
-                  </article>
-                ))}
-              </div>
-            ))}
+          <div className="hero-meta">
+            <p className="hero-clock mono-label">
+              <LiveClock city={location.city} timeZone={location.timeZone} />
+            </p>
+            <p className="hero-role mono-label" aria-label={heroRole}>
+              {Array.from(heroRole).map((ch, n) => (
+                <span key={n} className="hero-role-char" aria-hidden="true" style={{ "--n": n } as React.CSSProperties}>
+                  {ch}
+                </span>
+              ))}
+            </p>
           </div>
         </section>
 
+        <section className="showcase" id="showcase" aria-labelledby="showcase-title">
+          <div className="sec-head wrap">
+            <p className="mono-label sec-kicker" data-reveal>[ 01 — Motion &amp; UI ]</p>
+            <h2 className="section-title" id="showcase-title" data-split>Interfaces in motion</h2>
+          </div>
+          <ShowcaseCarousel />
+        </section>
+
+        <section className="work wrap" id="work">
+          <div className="sec-head">
+            <p className="mono-label sec-kicker" data-reveal>[ 02 — Case studies ]</p>
+            <h2 className="section-title" data-split>Selected Work</h2>
+          </div>
+          <WorkStack items={work} />
+        </section>
+
+        <section className="playground wrap" id="playground">
+          <div className="sec-head sec-head-split">
+            <div>
+              <p className="mono-label sec-kicker" data-reveal>[ 03 — Playground ]</p>
+              <h2 className="section-title" data-split>{playground.title}</h2>
+            </div>
+            <p className="sec-lead" data-reveal>{playground.lead}</p>
+          </div>
+          <Playground />
+        </section>
+
         <section className="about wrap" id="about">
+          <p className="mono-label sec-kicker" data-reveal>[ 04 — About ]</p>
           <h2 className="section-title" data-split>About</h2>
           <div className="about-grid">
             <p className="about-highlight" data-split style={{ "--step": "25ms" } as React.CSSProperties}>

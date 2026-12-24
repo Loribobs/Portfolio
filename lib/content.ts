@@ -5,7 +5,8 @@ export const email = "jolubomehin@gmail.com";
 export const nav = {
   logo: "LOROMI",
   links: [
-    { label: "PROJECTS", href: "/#work" },
+    { label: "WORK", href: "/#work" },
+    { label: "PLAYGROUND", href: "/#playground" },
     { label: "ABOUT", href: "/#about" },
     { label: "RESUME", href: "#" }, // TODO: link to résumé PDF
   ],
@@ -16,6 +17,35 @@ export const heroRole = "Product Designer at Kudy";
 
 export const intro =
   "I'm Loromi - a digital experience designer with experience across Fintech, B2B, SaaS and emerging technology.";
+
+/** Shown in the hero next to a live clock */
+export const location = { city: "London, UK", timeZone: "Europe/London" };
+
+/**
+ * Motion & UI carousel on the homepage.
+ * Each item shows a placeholder until `src` is set: a video (.mp4) or an image in /public/showcase/.
+ * Add `poster` for videos. `ratio` is width / height of the card (all cards share one height).
+ */
+export type ShowcaseItem = { title: string; tag: string; src?: string; poster?: string; ratio?: number };
+
+export const showcase: ShowcaseItem[] = [
+  { title: "Onboarding flow", tag: "Mobile · Motion" },
+  { title: "Portfolio dashboard", tag: "Web · UI" },
+  { title: "Fund details", tag: "Mobile · UI" },
+  { title: "Micro-interactions", tag: "Motion" },
+  { title: "Checkout", tag: "Mobile · Motion" },
+  { title: "Data visualisation", tag: "Web · UI" },
+  { title: "Design system", tag: "Components" },
+  { title: "AI assistant", tag: "Web · Motion" },
+  { title: "Notifications", tag: "Mobile · UI" },
+  { title: "Landing page", tag: "Web · Motion" },
+];
+
+/** UI playground tiles: small live components built in code */
+export const playground = {
+  title: "Playground",
+  lead: "Small things, built to feel good. Every tile here is live — poke at it.",
+};
 
 export type Project = {
   slug: string;
@@ -61,35 +91,6 @@ export const projects: Project[] = [
     color: "#141414",
     mobileRatio: 358 / 245,
     video: "/videos/socius-ai.mp4",
-    fit: "cover",
-  },
-  {
-    slug: "includeme",
-    title: "IncludeMe",
-    description:
-      "A mobile experience that helps neurodivergent employees understand their workplace rights and access reasonable adjustments.",
-    color: "#141414",
-    mobileRatio: 930 / 1080,
-    video: "/videos/includeme.mp4",
-    fit: "contain",
-  },
-  {
-    slug: "kicksmart",
-    title: "KickSmart",
-    description:
-      "A smarter way for amateur EA FC players to sharpen their skills, elevate performance, and maintain their wellbeing.",
-    color: "#141414",
-    mobileRatio: 1272 / 1440,
-    video: "/videos/kicksmart.mp4",
-    fit: "contain",
-  },
-  {
-    slug: "control-lane",
-    title: "Control Lane",
-    description: "Bringing client accounts, compliance, and transactions into one control centre.",
-    color: "#141414",
-    mobileRatio: 2230 / 1440,
-    video: "/videos/control-lane.mp4",
     fit: "cover",
   },
 ];
